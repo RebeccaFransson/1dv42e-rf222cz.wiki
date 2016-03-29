@@ -7,9 +7,5 @@
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall)
 * [Installationsanvisningar]()
 
-##Iterationsplaner
+##Iterationsplaner och tidsrapporter
 1. [Iterationsplan 1 - v13](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplan-1)
-
-
-##Tidsrapporter
-1. [Tidsrapport Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Tidsrapport-Inception)
