@@ -13,9 +13,9 @@ Rebecca Fransson, rf222cz@student.lnu.se
 
 
 ###Tidsplan
-|Vecka|12|13|14|15|16|17|18|19|20|21|
+|Vecka|13|14|15|16|17|18|19|20|21|
 |----:|:-------|------|----------|------|----------|-------|------|----------|------|----------|
-||Uppstart|Inception|Inception|Elaboration|Elaboration|Construction|Construction|Construction|Transistion|Avslut|
+||Inception|Inception|Elaboration|Elaboration|Construction|Construction|Construction|Transistion|Avslut|
 
 Tidsplanen för detta projekt är uppdelat i fyra olika faser. Under alla faserna skall dokumentation i form utav tidsrapporter och iterationsplaner skrivas.
 
