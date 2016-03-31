@@ -9,10 +9,13 @@ Jag ställde frågan "Vilken sorts applikation ska jag göra på mitt självstä
 Jag bollade fler idéer med mina föräldrar och kom då fram till att det inte finns någon annan applikation som liknar min idé. En applikation där man som användare kan registrera en runda genom att applikationen spårar rundan man går genom GPS. Rundan användaren precis har gått sparar sedan i applikationens publika databas där alla användare kan ta del utav denna runda. Applikationens största syfte är att bidra med nya rundor till alla användare man kan ta sig runt på till fots, med cykel eller på en häst.
 
 ###Mål
-
+Applikationen skall ha ett inloggningssystem där varje individuell användare har ett konto. Som applikationens användare kan du söka på rundor i olika städer, rundor med olika taggar eller längden på en runda. En användare kan sedan välja att gå en runda som redan finns registrerad i applikationen. Väljer en användare att göra detta kommer statistiken för användarens runda jämföras med statistik från när andra användare gått samma runda. När en användare går en runda, registrera en ny runda eller följa en redan registrerad runda, kommer applikationen spåra användarens runda med GPS. 
 
 ###Resursplan, storleksuppfattning
+Applikationen kommer skrivas med hjälp utav React Native. På på sätt kan jag använda mina redan vunna kunskaper i och samtidigt få en utmaningen med ett nytt ramverk. Applikationen kommer sedan hostas på min digital-ocean server.
+Se mer om tekniker i den (tekniska-specifikationen)[https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation]
 
+Jag planerar på att få alla projektets baskrav(Går att läsa i [visionen](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)) klara på dessa kommande 9 veckor. Därför ser jag projektets storlek som realistisk.  
 
 ###Tidsplan
 |Vecka|13|14|15|16|17|18|19|20|21|
