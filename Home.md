@@ -8,4 +8,4 @@
 * [Installationsanvisningar]()
 
 ##Iterationsplaner och tidsrapporter
-1. [Iterationsplan 1 - v13](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplan-1)
+1. [Iterationsplaner Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplan-Inception)
