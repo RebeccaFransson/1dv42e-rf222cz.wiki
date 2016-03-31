@@ -1,10 +1,12 @@
-#Projektnamn
+#Track n' share
 
 Rebecca Fransson, rf222cz@student.lnu.se
 
 ###Bakgrund
+Jag ställde frågan "Vilken sorts applikation ska jag göra på mitt självständiga arbete?" vid middagsbordet en kväll när jag hälsade på mina föräldrar. Min mor fick idén att jag kunde göra en applikation där man kunde söka på ridvägar, då jag hade pratat om att jag inte visste fler ridvänliga stigar som jag kunde gå på tillsammans med min häst. 
 
 ###Syfte
+Jag bollade fler idéer med mina föräldrar och kom då fram till att det inte finns någon annan applikation som liknar min idé. En applikation där man som användare kan registrera en runda genom att applikationen spårar rundan man går genom GPS. Rundan användaren precis har gått sparar sedan i applikationens publika databas där alla användare kan ta del utav denna runda. Applikationens största syfte är att bidra med nya rundor till alla användare man kan ta sig runt på till fots, med cykel eller på en häst.
 
 ###Mål
 
