@@ -5,11 +5,11 @@
 |Studera|React|Ej påbörjat|3 h| h||
 |Implementation|Sätta upp utvecklingsmiljö|Ej påbörjat|2 h| h||
 |Implementation|App i React|Ej påbörjat|5 h| h||
-|Dokumentation|Vision|Ej påbörjat|1 h| h||
+|Dokumentation|Vision|Ej påbörjat|1 h| 1.5h||
 |Dokumentation|Projektplan|Ej påbörjat|3 h| h||
 |Dokumentation|Planera denna iteration|Klart|2 h| 2h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 timmar**|**2 timmar**|
+|**Sammanlagt**|||**20 timmar**|**3.5 timmar**|
 
 ###Mål
 Veckas mål är att bestämma mig för vilket ramverk jag kommer använda mig utav därför kommer mycket tid denna veckan gå åt till att studera. Jag skall också skriva färdigt visionen och projektplanen.
