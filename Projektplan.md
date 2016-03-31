@@ -13,7 +13,7 @@ Applikationen skall ha ett inloggningssystem där varje individuell användare h
 
 ###Resursplan, storleksuppfattning
 Applikationen kommer skrivas med hjälp utav React Native. På på sätt kan jag använda mina redan vunna kunskaper i och samtidigt få en utmaningen med ett nytt ramverk. Applikationen kommer sedan hostas på min digital-ocean server.
-Se mer om tekniker i den (tekniska-specifikationen)[https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation]
+Se mer om tekniker i den [tekniska-specifikationen](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation)
 
 Jag planerar på att få alla projektets baskrav(Går att läsa i [visionen](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)) klara på dessa kommande 9 veckor. Därför ser jag projektets storlek som realistisk.  
 
