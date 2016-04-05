@@ -25,3 +25,9 @@
 ###API
 Facebook - inloggning
 Google Maps - karta
+
+###NPM
+* babel - Transformerar våra JSX och ES6 kod till javascript (Supportar EI8)
+* react
+* react-dom
+* webpack - minifierar koden vid produktion 
