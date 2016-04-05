@@ -1,9 +1,9 @@
 #Iteration 1 v. 13 **Inception**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|React Native|Ej påbörjat|3 h| h||
+|Studera|React Native|Ej påbörjat|3 h|- h||
 |Studera|React.js|Påbörjat|3 h|5 h||
-|Implementation|Sätta upp utvecklingsmiljö|Ej påbörjat|2 h| h||
+|Implementation|Sätta upp utvecklingsmiljö|Ej påbörjat|2 h|- h||
 |Implementation|App i React|Ej påbörjat|3 h|4 h||
 |Dokumentation|Vision|Klar|1 h| 1.5h||
 |Dokumentation|Projektplan|Klar|3 h|3.5 h||
@@ -27,11 +27,12 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Implementation|Sätta upp utvecklingsmiljö|Ej påbörjat|2 h| h||
 |Implementation|App i React Native|Ej påbörjat|6 h| h||
 |Dokumentation|Risklistan|Ej påbörjat|1 h| h||
-|Dokumentation|Teknisk specifikation|Ej påbörjat|3 h| h||
-|Dokumentation|Kravspecifkation|Ej påbörjat|2 h| h||
+|Dokumentation|Teknisk specifikation|Ej påbörjat|1 h| h||
+|Dokumentation|Användningsfall|Ej påbörjat|2 h| h||
+|Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
 |Dokumentation|Projektplan|Ej påbörjat|1 h| h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-
+|**Sammanlagt**|||**20 timmar**|**20 timmar**|
 
 ###Föregående vecka
 Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag påbörjade mina studier om React Native. Och på så sätt förhoppningsvis få en bättre grund att stå på innan implementationen utav min applikation påbörjas.
