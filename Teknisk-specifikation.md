@@ -21,3 +21,7 @@
 
 ###Utvecklingsmiljö
 *Atom
+
+###API
+Facebook - inloggning
+Google Maps - karta
