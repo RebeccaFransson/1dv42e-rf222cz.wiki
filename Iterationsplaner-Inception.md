@@ -25,7 +25,7 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |----|-------|------|----------:|----------:|---:|
 |Studera|React.js och React Native|Påbörjat|3 h|2 h||
 |Studera|[ES6](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)|Klart|Oplanerat|0.5 h||
-|Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|0.5 h||
+|Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|1 h||
 |Implementation|Sätta upp utvecklingsmiljö|Påbörjat|2 h|1 h||
 |Implementation|App i React|Påbörjat|6 h|1.5 h||
 |Dokumentation|Risklistan|Ej påbörjat|1 h| h||
@@ -34,7 +34,7 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
 |Dokumentation|Projektplan|Ej påbörjat|1 h| h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 h**|**7.5 h**|
+|**Sammanlagt**|||**20 h**|**8 h**|
 
 ###Föregående vecka
 Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag påbörjade mina studier om React Native. Och på så sätt förhoppningsvis få en bättre grund att stå på innan implementationen utav min applikation påbörjas.
@@ -48,3 +48,6 @@ Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag på
 
 ###Reflektion
 Jag hittade en bra [tuturial](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b) på react.js som jag valde att titta på några avsnitt. Efter avsnitt tre bestämde jag mig för att följa hela under mitt projekts gång och började om och kodade tillsammans med denna tuturial. Skaparen utav dess tuturails använde sig utav webpack och ES6 därför valde jag att kolla in detta lite extra med hans halvtimmes tuturails på dessa. Detta gjorde att det blev mer studerande än vad jag hade planerat, men istället känner jag mig mer bekväm med react.js och webpack kändes nästan som ett måste för react.js. ES6 var kul att kolla in i då det finns några smarta lösningar jag tror jag kommer få använding utav i alla framtida projekt, så som destructure och templatestrings.
+
+###Avvikelser
+Jag fick något problem med webpack när jag skulle installera webpack-dev-server, detta gjorde att det tog längre tid än vad jag egentligen ville lägga ner.
