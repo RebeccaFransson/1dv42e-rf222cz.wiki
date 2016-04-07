@@ -23,8 +23,8 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 #Iteration 2 v. 14 **Inception**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|React.js och React Native|Påbörjat|3 h|1 h||
-|Implementation|Sätta upp utvecklingsmiljö|Påbörjat|2 h|2 h||
+|Studera|React.js och React Native|Påbörjat|3 h|2 h||
+|Implementation|Sätta upp utvecklingsmiljö|Påbörjat|2 h|1 h||
 |Implementation|App i React|Påbörjat|6 h|2 h||
 |Dokumentation|Risklistan|Ej påbörjat|1 h| h||
 |Dokumentation|Teknisk specifikation|Påbörjat|1 h|0.5 h||
