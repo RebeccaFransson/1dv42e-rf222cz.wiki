@@ -24,8 +24,8 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Studera|React.js och React Native|Påbörjat|3 h|2 h||
-|Studera|ES6|Klart|Oplanerat|0.5 h||
-|Studera|Webpack|Klart|Oplanerat|0.5 h||
+|Studera|[ES6](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)|Klart|Oplanerat|0.5 h||
+|Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|0.5 h||
 |Implementation|Sätta upp utvecklingsmiljö|Påbörjat|2 h|1 h||
 |Implementation|App i React|Påbörjat|6 h|1.5 h||
 |Dokumentation|Risklistan|Ej påbörjat|1 h| h||
