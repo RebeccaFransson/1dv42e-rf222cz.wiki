@@ -28,13 +28,13 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|1 h||
 |Implementation|Sätta upp utvecklingsmiljö|Påbörjat|2 h|1 h||
 |Implementation|App i React|Påbörjat|6 h|2.5 h||
-|Dokumentation|Risklistan|Ej påbörjat|1 h| h||
+|Dokumentation|Risklistan|Klart|1 h|1 h||
 |Dokumentation|Teknisk specifikation|Påbörjat|1 h|0.5 h||
 |Dokumentation|Användningsfall|Påbörjat|2 h|1 h||
 |Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
 |Dokumentation|Projektplan|Ej påbörjat|1 h| h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 h**|**9 h**|
+|**Sammanlagt**|||**20 h**|**10 h**|
 
 ###Föregående vecka
 Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag påbörjade mina studier om React Native. Och på så sätt förhoppningsvis få en bättre grund att stå på innan implementationen utav min applikation påbörjas.
