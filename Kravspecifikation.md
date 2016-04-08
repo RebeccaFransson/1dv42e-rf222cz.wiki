@@ -13,6 +13,8 @@
 |1.5|Jämföra olika användares statistik på samma runda|Ej påbörjat|-|Medel|1.3|
 
 ### 2.Funktionella krav
+|ID|Krav|Status|Tester|Prio.|Beroenden|
+|----|-------|----------|----------|----|----------:|
 |2.1|Nå mobilens GPS|Ej påbörjat|-|Hög||
 |2.2|Rundor sparas i databasen|Ej påbörjat|-|Hög|1.2|
 
