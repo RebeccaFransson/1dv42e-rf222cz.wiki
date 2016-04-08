@@ -17,4 +17,16 @@
 |----|-------|----------|----------|----|----------:|
 |2.1|Nå mobilens GPS|Ej påbörjat|-|Hög||
 |2.2|Rundor sparas i databasen|Ej påbörjat|-|Hög|1.2|
+|2.3|Användarens profil|Ej påbörjat|-|Hög|1.2|
+|2.4|Hantera(CRUD) egna rundor|Ej påbörjat|-|Hög|1.2|
 
+
+### 3. Användarvänlighet och designkrav
+|ID|Krav|Status|Prio.|Beroenden|Användartest|
+|----|-------|---------|----------|----|------:|
+|3.1|Inloggningssida|Ej påbörjat|Hög|1.1||
+|3.2|Navigering|Ej påbörjat|Hög|||
+|3.3|Spårning på karta|Ej påbörjat|Hög|||
+|3.4|Söka i databasen|Ej påbörjat|Hög|||
+|3.5|Tabell med rundor|Ej påbörjat|Hög|||
+|3.6|Användarens profil|Ej påbörjat|Hög|||
