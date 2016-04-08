@@ -20,14 +20,15 @@
 * Mongoose
 
 ###Utvecklingsmiljö
-*Atom
+* Atom
 
 ###API
-Facebook - inloggning
-Google Maps - karta
+* Facebook - inloggning
+* Google Maps - karta
 
 ###NPM
 * babel - Transformerar våra JSX och ES6 kod till javascript (Supportar EI8)
 * react
 * react-dom
 * webpack - minifierar koden vid produktion 
+* webpack-dev-server - minifierar koden vid varje förändring, slipper skriva `webpack` igen och ladda om sidan för förändring 
