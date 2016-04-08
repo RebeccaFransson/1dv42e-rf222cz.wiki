@@ -5,7 +5,7 @@
 * [Testdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista)
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall)
-* [Installationsanvisningar]()
+* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
 
 ##Iterationsplaner och tidsrapporter
 1. [Iterationsplaner Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Inception)
