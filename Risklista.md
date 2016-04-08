@@ -1,7 +1,8 @@
 Riskfaktor och påverkan bestäms utifrån skalan 1-5, där 1 inte är så stor risk/påverkan och 5 är hög risk/påverkan.
+Datumet uppdateras samtidigt som risken.
 
 ###Top fem
-|Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Status|Uppdaterad, Datum|
+|Risknamn|Krav|Riskfaktor|Påverkan|Åtgärd|Status|Datum|
 |---|----|----|----|---|---|----|
 |Ej få upp Android utveckningsmiljön||4|5|Ta hjälp från kunnig person|Ej påbörjad|8/4|
 |Publicering utav applikationen||2|3|Byta hosting tjänst|Ej påbörjad|8/4|
@@ -10,6 +11,6 @@ Riskfaktor och påverkan bestäms utifrån skalan 1-5, där 1 inte är så stor 
 |Räkna ut statistik om en runda|1.3|4|4||Ej påbörjad|8/4|
 
 ###Riskspecifikation
-|Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Status|Uppdaterad, Datum|
+|Risknamn|Krav|Riskfaktor|Påverkan|Åtgärd|Status|Datum|
 |---|----|----|----|---|---|----|
 ||||||Ej påbörjad|/4|
