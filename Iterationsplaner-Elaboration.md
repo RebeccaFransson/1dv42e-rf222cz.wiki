@@ -8,6 +8,7 @@
 |Dokumentation|Klassdiagram|Ej påbörjat|1 h| h||
 |Dokumentation|Skissa prototyp|Ej påbörjat|2 h| h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h|1 h||
+|**Sammanlagt**|||**20 h**|** h**|
 
 ###Mål
 * Första skissen på domänmodell, databasmodell och klassdiagram skall skapas
