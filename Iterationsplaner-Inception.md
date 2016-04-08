@@ -33,8 +33,8 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Dokumentation|Användningsfall|Påbörjat|2 h|1 h||
 |Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
 |Dokumentation|Projektplan|Ej påbörjat|1 h| h||
-|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 h**|**10 h**|
+|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h|1 h||
+|**Sammanlagt**|||**20 h**|**11 h**|
 
 ###Föregående vecka
 Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag påbörjade mina studier om React Native. Och på så sätt förhoppningsvis få en bättre grund att stå på innan implementationen utav min applikation påbörjas.
