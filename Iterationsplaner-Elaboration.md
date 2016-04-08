@@ -2,7 +2,8 @@
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Studera|Testramverk|Ej påbörjat|3 h|2 h||
-|Implementation|Inloggningssystem|Ej påbörjat|12 h| h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementation|Inloggningssystem|Ej påbörjat|8 h| h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Design|Inloggningssystem|Ej påbörjat|4 h| h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Domänmodell|Ej påbörjat|1 h| h||
 |Dokumentation|Databasmodell|Ej påbörjat|0.5 h| h||
 |Dokumentation|Klassdiagram|Ej påbörjat|1 h| h||
