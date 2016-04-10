@@ -23,15 +23,15 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 #Iteration 2 v. 14 **Inception**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|React.js och React Native|Påbörjat|3 h|3 h||
+|Studera|React.js och React Native|Klart|3 h|3 h||
 |Studera|[ES6](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)|Klart|Oplanerat|0.5 h||
 |Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|1 h||
 |Implementation|Sätta upp utvecklingsmiljö|Påbörjat|3 h|1 h||
-|Implementation|App i React|Påbörjat|6 h|5 h||
+|Implementation|App i React|Klart|6 h|5 h||
 |Dokumentation|Risklistan|Klart|1 h|1 h||
-|Dokumentation|Teknisk specifikation|Påbörjat|1 h|0.5 h||
+|Dokumentation|Teknisk specifikation|Klart|1 h|0.5 h||
 |Dokumentation|Användningsfall|Påbörjat|2 h|2 h||
-|Dokumentation|Kravspecifikation|Påbörjat|2 h|1 h||
+|Dokumentation|Kravspecifikation|Klart|2 h|1 h||
 |Dokumentation|Projektplan|Klart|1 h|1 h||
 |Dokumentation|Planera nästa iteration|Klart|1 h|1 h||
 |**Sammanlagt**|||**20 h**|**17 h**|
