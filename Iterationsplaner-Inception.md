@@ -26,7 +26,7 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Studera|React.js och React Native|Klart|3 h|3 h||
 |Studera|[ES6](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)|Klart|Oplanerat|0.5 h||
 |Studera|[Webpack](https://www.youtube.com/watch?v=9kJVYpOqcVU&annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc)|Klart|Oplanerat|1 h||
-|Implementation|Sätta upp utvecklingsmiljö|Påbörjat|3 h|2.5 h||
+|Implementation|Sätta upp utvecklingsmiljö|Påbörjat|3 h|3.5 h||
 |Implementation|App i React|Klart|6 h|3.5 h||
 |Dokumentation|Risklistan|Klart|1 h|1 h||
 |Dokumentation|Teknisk specifikation|Klart|1 h|0.5 h||
@@ -34,7 +34,7 @@ Kravspecifikationen tog något längre tid än planerat då datorn bestämde sig
 |Dokumentation|Kravspecifikation|Klart|2 h|1 h||
 |Dokumentation|Projektplan|Klart|1 h|1 h||
 |Dokumentation|Planera nästa iteration|Klart|1 h|1 h||
-|**Sammanlagt**|||**20 h**|**17 h**|
+|**Sammanlagt**|||**20 h**|**18 h**|
 
 ###Föregående vecka
 Förra veckan bestämde jag mig att för fokusera mer på react.js innan jag påbörjade mina studier om React Native. Och på så sätt förhoppningsvis få en bättre grund att stå på innan implementationen utav min applikation påbörjas.
@@ -51,5 +51,7 @@ Jag hittade en bra [tuturial](https://www.youtube.com/playlist?list=PLoYCgNOIyGA
 
 ###Avvikelser
 Jag fick något problem med webpack när jag skulle installera webpack-dev-server, detta gjorde att det tog längre tid än vad jag egentligen ville lägga ner.
+
+Uppsättningen utav utvecklingsmiljön, Android Studio och Java Development Kit, tog längre tid än planerat fastän jag räknade med att få problem och lade till en timme till den planerade tiden.
 
 Det lades också fler timmar på den teoretiska delen utav kursen denna veckan därför försvann några timmar från det praktiska. Dessa timmarna planeras att tas igen i framtiden.
