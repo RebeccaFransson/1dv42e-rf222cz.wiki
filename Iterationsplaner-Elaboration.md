@@ -8,6 +8,7 @@
 |Dokumentation|Databasmodell|Ej påbörjat|0.5 h| h||
 |Dokumentation|Klassdiagram|Ej påbörjat|1 h| h||
 |Dokumentation|Skissa prototyp|Ej påbörjat|2 h| h||
+|Dokumentation|Kravspecifikation|Påbörjat|Oplanerat|0.5 h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
 |**Sammanlagt**|||**20 h**|**1 h**|
 
