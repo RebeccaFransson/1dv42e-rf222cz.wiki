@@ -21,3 +21,4 @@
 
 ###Avvikelser
 problem med att få key hash för att skapa app på fb. 
+problem att bygga app med npm react-native-facebook-login -> tydligen supportar inte windows filvägar som är längre 240 karaktäreorde att jag inte kunde bygga appen. Gjorde jag något åt detta kom bara fler problem och errors. Istället avinstallarade jag npm et och letade efter ett nytt login-npm
