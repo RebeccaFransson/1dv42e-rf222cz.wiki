@@ -20,5 +20,6 @@
 * Påbörja inloggningssystem med Facebook API
 
 ###Avvikelser
-problem med att få key hash för att skapa app på fb. 
-problem att bygga app med npm react-native-facebook-login -> tydligen supportar inte windows filvägar som är längre 240 karaktäreorde att jag inte kunde bygga appen. Gjorde jag något åt detta kom bara fler problem och errors. Istället avinstallarade jag npm et och letade efter ett nytt login-npm
+När jag påbörjade inloggningssidan började jag med att registrera min app på facebook så jag kunde få använda deras API. Dock hade jag problem att få en key hash från windows som var tvungen att lämnas till facebook för att kunna registera en applikation.
+När jag sedan sklle installera ett npm för att underlätta facebook-login uppstod ett till problem. Tydligen supportar inte windows filvägar som är längre 240 karaktäreorde som gjorde att jag inte kunde bygga appen med detta npm. Om jag sedan gjorde jag något åt detta kom bara fler problem och errors. Istället avinstallarade jag detta npm och letade efter ett nytt login-npm.
+Efter jag hade avinstallerat detta login-npm så fanns det fortfarande ändrade filer som gjorde att jag inte längre kunde bygga mitt projekt. Eftersom jag inte kommit så långt valde jag att skapa ett nytt react-native proejtk och brja om. Men detta gick inte heller att bygga. Efter mycket googlande visade sig att jag avr tvungen att ändra min ANDROID_HOMe variabel IGEN! Allt detta tog en hel dags arbete...
