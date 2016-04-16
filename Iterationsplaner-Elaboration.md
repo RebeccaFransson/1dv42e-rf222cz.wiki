@@ -2,7 +2,7 @@
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Studera|Testramverk|Påbörjat|3 h|1 h||
-|Implementation|Inloggningssystem|Påbörjat|8 h|16 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementation|Inloggningssystem|Påbörjat|8 h|18 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|Inloggningssystem|Ej påbörjat|4 h| h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Domänmodell|Ej påbörjat|1 h| h||
 |Dokumentation|Databasmodell|Ej påbörjat|0.5 h| h||
@@ -10,7 +10,7 @@
 |Dokumentation|Skissa prototyp|Påbörjat|2 h|1 h||
 |Dokumentation|Kravspecifikation|Påbörjat|Oplanerat|0.5 h||
 |Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 h**|**18.5 h**|
+|**Sammanlagt**|||**20 h**|**20.5 h**|
 
 ###Mål
 * Första skissen på domänmodell, databasmodell och klassdiagram skall skapas
@@ -24,3 +24,6 @@ När jag påbörjade inloggningssidan började jag med att registrera min app p�
 När jag sedan sklle installera ett npm för att underlätta facebook-login uppstod ett till problem. Tydligen supportar inte windows filvägar som är längre 240 karaktäreorde som gjorde att jag inte kunde bygga appen med detta npm. Om jag sedan gjorde jag något åt detta kom bara fler problem och errors. Istället avinstallarade jag detta npm och letade efter ett nytt login-npm.
 Efter jag hade avinstallerat detta login-npm så fanns det fortfarande ändrade filer som gjorde att jag inte längre kunde bygga mitt projekt. Eftersom jag inte kommit så långt valde jag att skapa ett nytt react-native proejtk och brja om. Men detta gick inte heller att bygga. Efter mycket googlande visade sig att jag var tvungen att ändra min ANDROID_HOME variabel IGEN! Allt detta tog en hel dags arbete...
 Hittade sedan ett annat npm som hjälpe till med auth för facebook. Efter en dags arbete att försöka lösa en osynlig knapp som antagligen uppstod för att detta npm inte var tillräckligt anpassat för android.
+
+#Byte utav projekt idé
+Oddsen att jag lyckas med en react-native appliktion till android som är skriven på windows är riktigt låga tydligen. Utvecklingen för android appliaktioner med react-native har inte kommit så långt än och verkligen inte på en windows-maskin. Detta borde jag kollat upp tidigare. Men efter 3 veckors arbete och inte mer än en "hello world" applikation så har jag bestämt mig för att byta projekt-idé. Detta för att jag hellre vill ha en slutprodukt som jag är stolt över, och faktiskt har haft kul under projektets gång, än en halvtasktig applikation som jag stressat och slitit av mig håret på grund utav. 
