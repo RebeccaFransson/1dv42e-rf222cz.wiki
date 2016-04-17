@@ -1,3 +1,5 @@
+[Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
+
 * [Visionsdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)
 * [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan)
 * [Kravspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)
