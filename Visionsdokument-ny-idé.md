@@ -1,0 +1,13 @@
+I våras funderade jag på hur mina följare på Instagram ser ut, hur många jag har nu och om de är fler nu än vad de var för något år sedan. Jag bestämde mig för att söka upp en bra webbapplikation som räknade ut statistik om min Instagram. Jag sprang på sidan [websta](http://websta.me/), som är en rörig sida som inte är så användarvänlig. Jag valde dock att prova den ändå. Jag var tvungen att skriva in en email adress och inom några minuter hade dem räknat ut lite statisk om min Instagram. Statistiken dem visade mig var inte användarvänlig och såg inte särskilt proffsig ut. Jag var inte nöjd med informationen jag fått utav webstra och googlade till mig andra applikationer. Jag hittade några som var bättre, så som [iconosquare](http://iconosquare.com/instagram-analytics) som dock tar betalt för sin service efter 7 gratis dagar. 
+
+Jag började sedan fundera lite på hur dem kommer fram till denna statistik om min Instagram. Då jag alltid varit rätt intresserad i mattematik kunde jag inte sluta tänka på hur många uträkningar som hade gjorts för att f tag på denna statistik. Jag blev mer och mer sugen på att prova på att göra det själv och se hur mycket information jag kunde få ut. Och kanske kunde jag dela den formationen med mina vänner på Facebook? Men eftersom jag redan hade påbörjat mitt projekt i react-native så bestämde jag mig för att göra det till ett sommar-projekt.
+
+Men nu när jag kommit underfund med att jag inte kommer klara av att skapa en användbar Android applikation, i react-native på en Windows maskin, ser jag det som ett tillfälle att göra denna Instagram-statisik-idé istället!
+
+Målgruppen till detta nya projekt är människor som börjar utöka sin Instagram. Personer som är intresserade, så som jag var, på hur långt de har kommit sedan dag ett.
+
+Det finns liknande applikationer, som går att läsa om [här](http://www.makeuseof.com/tag/instagram-websites-will-tell/). Men jag vill skapa denna applikation för detta är intressant för mig. Jag är intresserad utav dessa applikationer och vill så gärna prova på att skapa en sådan själv!
+
+Applikationen kommer vara skriven i HMTL, CSS och Javascipt på både klienten och på servern, med node.js. 
+Då jag redan studerat react.js så är detta ett ramverk som jag vill använda mig utav i applikationen. React.js blir allt större och jag har bara hört positiva saker om ramverket och vill därför lära mig använda detta fullt ut. 
+Jag vill göra denna applikation riktigt användarvänlig och med ett häftigt utseende! Därför vill jag använda mig utav något ramverk för att hjälpa mig göra coola animeringar och snygga grafer. Som till exempel [Chart.js](http://www.chartjs.org/). 
