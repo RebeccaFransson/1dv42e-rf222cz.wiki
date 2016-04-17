@@ -10,7 +10,7 @@ Det finns liknande applikationer, som går att läsa om [här](http://www.makeus
 
 Applikationen kommer vara skriven i HMTL, CSS och Javascipt på både klienten och på servern, med node.js. 
 Då jag redan studerat react.js så är detta ett ramverk som jag vill använda mig utav i applikationen. React.js blir allt större och jag har bara hört positiva saker om ramverket och vill därför lära mig använda detta fullt ut. 
-Jag vill göra denna applikation riktigt användarvänlig och med ett häftigt utseende! Därför vill jag använda mig utav något ramverk för att hjälpa mig göra coola animeringar och snygga grafer. Som till exempel [Chart.js](http://www.chartjs.org/). 
+Jag vill göra denna applikation riktigt användarvänlig och med ett häftigt utseende! Därför vill jag använda mig utav något ramverk för att hjälpa mig göra coola animationer och snygga grafer. Som till exempel [Chart.js](http://www.chartjs.org/). 
 
 
 ###Baskrav
@@ -32,7 +32,7 @@ Applikationen skall...
 * antal likes/månad
 * 
 
-Applikationen är tänkt så att en användare loggar in med sitt Instagram-konto och lite information sparas om användaren i en datorbas. Applikationen skall sedan så snabbt som möjligt räkna ut den statisk som går att räkna ut från datan som applikationen får från Instagrams-api. Denna statisk skall sedan visas för användaren på ett häftigt, modernt och trevligt sätt. Applikationen skall ge intrycket att det är en proffsig applikation som går att förlita sig på. 
+Applikationen är tänkt så att en användare loggar in med sitt Instagram-konto och lite information sparas om användaren i en databas. Applikationen skall sedan så snabbt som möjligt räkna ut den statisk som går att räkna ut från datan som applikationen får från Instagrams-api. Denna statisk skall sedan visas för användaren på ett häftigt, modernt och trevligt sätt. Applikationen skall ge intrycket att det är en proffsig applikation som går att förlita sig på. 
 
 Användaren kommer också att få reda på att mer statisk kommer räknas ut i framtiden, då applikationen samlar på sig data om användaren varje dag som går efter första inloggningen. Till exempel går det inte att veta hur många följare användaren hade innan den började använda denna applikationen. Men det går att räkna ut efter användaren registreat sig på denna applikationen med sitt Instagram-konto.
 
