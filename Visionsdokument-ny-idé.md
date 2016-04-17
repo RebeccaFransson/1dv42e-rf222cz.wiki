@@ -11,3 +11,31 @@ Det finns liknande applikationer, som går att läsa om [här](http://www.makeus
 Applikationen kommer vara skriven i HMTL, CSS och Javascipt på både klienten och på servern, med node.js. 
 Då jag redan studerat react.js så är detta ett ramverk som jag vill använda mig utav i applikationen. React.js blir allt större och jag har bara hört positiva saker om ramverket och vill därför lära mig använda detta fullt ut. 
 Jag vill göra denna applikation riktigt användarvänlig och med ett häftigt utseende! Därför vill jag använda mig utav något ramverk för att hjälpa mig göra coola animeringar och snygga grafer. Som till exempel [Chart.js](http://www.chartjs.org/). 
+
+
+###Baskrav
+Applikationen skall...
+* ...vara användarvänlig och ge ett proffsigt intryck
+* ...ha ett trevligt flöde genom byten utav grafer
+* ...räkna ut statisk om användarens Instagram
+* ...räkna ut vilken bild som är populäraste
+* ...visa top 10 populäraste bilderna alltid/i år
+* ...visa en graf över tillökningen utav alla bilder
+* ...visa användaren mest populära taggar
+* ...visa användarens antal relationer
+* ...visa användaren antal likes för de senaste 12 månaderna i en graf
+
+
+#####Räkna statistik
+* tillväxten utav följare (både nya och förlorade)
+* tillväxten utav likes
+* antal likes/månad
+* 
+
+Applikationen är tänkt så att en användare loggar in med sitt Instagram-konto och lite information sparas om användaren i en datorbas. Applikationen skall sedan så snabbt som möjligt räkna ut den statisk som går att räkna ut från datan som applikationen får från Instagrams-api. Denna statisk skall sedan visas för användaren på ett häftigt, modernt och trevligt sätt. Applikationen skall ge intrycket att det är en proffsig applikation som går att förlita sig på. 
+
+Användaren kommer också att få reda på att mer statisk kommer räknas ut i framtiden, då applikationen samlar på sig data om användaren varje dag som går efter första inloggningen. Till exempel går det inte att veta hur många följare användaren hade innan den började använda denna applikationen. Men det går att räkna ut efter användaren registreat sig på denna applikationen med sitt Instagram-konto.
+
+
+
+Det svåraste med denna applikationen kommer inte att vara alla uträkningarna. Jag tror det kommer vara att få till en snygg applikation, då jag inte är någon designer ser jag detta som den största utmaningen. Men en trevlig och snygg applikation, med häftiga animationer är något som jag länge velat prova på att göra. Det andra svåra i applikationen kommer vara att hålla applikationen så snabb som möjligt. Jag vill inte att mina användare skall gå in på min applikation och sedan hinna trötta för att laddnings-tiden för att få all data är för lång. Detta kommer också vara min top prioritet!
