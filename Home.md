@@ -1,13 +1,7 @@
-[Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
+#Nya idén
+* [Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
 
-* [Visionsdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)
-* [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan)
-* [Kravspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)
-* [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation)
-* [Testdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)
-* [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista)
-* [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall)
-* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
+
 
 ##Iterationsplaner och tidsrapporter
 1. [Iterationsplaner Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Inception)
@@ -16,3 +10,15 @@
 
 ##Skisser
 * [Första skisser - 13/4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-13-4)
+
+
+
+#Gamla idén
+* [Visionsdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)
+* [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan)
+* [Kravspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)
+* [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation)
+* [Testdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)
+* [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista)
+* [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall)
+* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
