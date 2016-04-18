@@ -2,15 +2,16 @@
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Studera|Testramverk|Påbörjat|3 h|1 h||
-|Implementation|Inloggningssystem|Påbörjat|8 h|18 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementation|Inloggningssystem|Påbörjat|8 h|20 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|Inloggningssystem|Ej påbörjat|4 h| h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Domänmodell|Ej påbörjat|1 h| h||
 |Dokumentation|Databasmodell|Ej påbörjat|0.5 h| h||
 |Dokumentation|Klassdiagram|Ej påbörjat|1 h| h||
 |Dokumentation|Skissa prototyp|Påbörjat|2 h|1 h||
 |Dokumentation|Kravspecifikation|Påbörjat|Oplanerat|0.5 h||
-|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20 h**|**20.5 h**|
+|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h|0.5 h||
+|Dokumentation|Skriva ny vision|Klart|Oplanerat|2 h||
+|**Sammanlagt**|||**20 h**|**25 h**|
 
 ###Mål
 * Första skissen på domänmodell, databasmodell och klassdiagram skall skapas
@@ -27,3 +28,18 @@ Hittade sedan ett annat npm som hjälpe till med auth för facebook. Efter en da
 
 #Byte utav projekt idé
 Oddsen att jag lyckas med en react-native appliktion till android som är skriven på windows är riktigt låga tydligen. Utvecklingen för android appliaktioner med react-native har inte kommit så långt än och verkligen inte på en windows-maskin. Detta borde jag kollat upp tidigare. Men efter 3 veckors arbete och inte mer än en "hello world" applikation så har jag bestämt mig för att byta projekt-idé. Detta för att jag hellre vill ha en slutprodukt som jag är stolt över, och faktiskt har haft kul under projektets gång, än en halvtasktig applikation som jag stressat och slitit av mig håret på grund utav. 
+
+#Iteration 4 v. 16 **Elaboration**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Implementation|Inloggningssystem|Ej påbörjat|8 h| h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Design|Inloggningssystem|Ej påbörjat|4 h| h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Dokumentation|Domänmodell|Ej påbörjat|1 h| h||
+|Dokumentation|Skissa prototyp|Ej påbörjat|1 h| h||
+|Dokumentation|Projektplan|Ej påbörjat|2 h| h||
+|Dokumentation|Tekniskspecifikation|Ej påbörjat|1 h| h||
+|Dokumentation|Användningsfall|Ej påbörjat|1 h| h||
+|Dokumentation|Risklistan|Ej påbörjat|1 h| h||
+|Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
+|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
+|**Sammanlagt**|||**22 h**|**h**|
