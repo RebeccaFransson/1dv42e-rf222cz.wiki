@@ -27,8 +27,9 @@ Efter jag hade avinstallerat detta login-npm så fanns det fortfarande ändrade 
 Hittade sedan ett annat npm som hjälpe till med auth för facebook. Efter en dags arbete att försöka lösa en osynlig knapp som antagligen uppstod för att detta npm inte var tillräckligt anpassat för android.
 
 #Byte utav projekt idé
-Oddsen att jag lyckas med en react-native appliktion till android som är skriven på windows är riktigt låga tydligen. Utvecklingen för android appliaktioner med react-native har inte kommit så långt än och verkligen inte på en windows-maskin. Detta borde jag kollat upp tidigare. Men efter 3 veckors arbete och inte mer än en "hello world" applikation så har jag bestämt mig för att byta projekt-idé. Detta för att jag hellre vill ha en slutprodukt som jag är stolt över, och faktiskt har haft kul under projektets gång, än en halvtasktig applikation som jag stressat och slitit av mig håret på grund utav. 
-
+Oddsen att jag lyckas med en react-native appliktion till android som är skriven på windows är tydligen riktigt låga. Utvecklingen för android applikationer med react-native har inte kommit så långt än och verkligen inte på en windows-maskin. Detta borde jag kollat upp tidigare. Men efter 3 veckors arbete och inte mer än en "hello world" applikation så har jag bestämt mig för att byta projekt-idé. Detta för att jag hellre vill ha en slutprodukt som jag är stolt över, och faktiskt har haft kul under projektets gång, än en halvtasktig applikation som jag stressat och slitit av mig håret på grund utav. 
+Denna veckan hade som fokus att minska riskerna med projektet. Istället inträffade dem största risker som hade störst påverkan på mitt projekt. Jag försöker se det som en bra sak att jag la märket till detta i tid istället för att vara ledsen att jag misslyckades. `Sometimes you win, sometimes you learn`
+ 
 #Iteration 4 v. 16 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
