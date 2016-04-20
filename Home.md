@@ -1,7 +1,7 @@
 #Nya idén
 * [Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
+* [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan-ny-id%C3%A9)
 * [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
-
 
 
 ##Iterationsplaner och tidsrapporter
