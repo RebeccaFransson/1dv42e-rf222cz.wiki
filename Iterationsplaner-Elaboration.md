@@ -35,7 +35,7 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 |----|-------|------|----------:|----------:|---:|
 |Studera|Flux, Redux|Påbörjat|3 h|3 h||
 |Implementation|Inloggningssystem|Påbörjat|8 h|2 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Design|Inloggningssystem|Ej påbörjat|4 h| h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Design|Inloggningssystem|Påbörjat|4 h|0.5 h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Skissa prototyp|Ej påbörjat|1 h| h||
 |Dokumentation|Projektplan|Ej påbörjat|2 h| h||
 |Dokumentation|Tekniskspecifikation|Ej påbörjat|1 h| h||
