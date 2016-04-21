@@ -46,4 +46,5 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 
 ###Avvikelser
 Stod inte ut med att jag avr tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
-Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/watch?v=w04vYHuhHZE&index=7&list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube.
+
+Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube.
