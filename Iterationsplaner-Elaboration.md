@@ -37,14 +37,14 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 |Implementation|Inloggningssystem|Påbörjat|8 h|2 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|Inloggningssystem|Påbörjat|4 h|0.5 h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Skissa prototyp|Ej påbörjat|1 h| h||
-|Dokumentation|Projektplan|Ej påbörjat|2 h| h||
-|Dokumentation|Tekniskspecifikation|Ej påbörjat|1 h| h||
-|Dokumentation|Användningsfall|Ej påbörjat|1 h| h||
+|Dokumentation|Projektplan|Klart|2 h|1 h||
+|Dokumentation|Tekniskspecifikation|Klart|1 h|1 h||
+|Dokumentation|Användningsfall|Ej påbörjat|1 h|1.5 h||
 |Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
-|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**23 h**|**4 h**|
+|Dokumentation|Planera nästa iteration|Klart|1 h|1 h||
+|**Sammanlagt**|||**23 h**|**10 h**|
 
 ###Avvikelser
-Stod inte ut med att jag avr tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
+Stod inte ut med att jag var tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
 
 Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube.
