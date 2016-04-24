@@ -2,11 +2,14 @@
 * [Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
 * [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan-ny-id%C3%A9)
 * [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
+* [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall-ny-id%C3%A9)
+* [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista-ny-id%C3%A9)
 
 
 ##Iterationsplaner och tidsrapporter
 1. [Iterationsplaner Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Inception)
 1. [Iterationsplaner Elaboration](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Elaboration)
+1. [Iterationsplaner Construction](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Construction)
 
 
 ##Skisser
