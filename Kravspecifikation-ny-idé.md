@@ -1,0 +1,31 @@
+### 1. Baskrav
+|ID|Krav|Status|Tester|Prio.|Beroenden|
+|----|-------|----------|----------|----|----------:|
+|1.1|Inloggningssystem|Klart|-|Hög|-|
+|1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Ej påbörjat|-|Hög|-|
+|1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Ej påbörjat|-|Hög|-|
+
+
+### 2. Statistik krav
+|ID|Krav|Status|Tester|Prio.|Beroenden|
+|----|-------|----------|----------|----|----------:|
+|2.1|Räkna ut användarens populäraste bild|Ej påbörjat|-|Hög|-|
+|2.2|Räkna ut tillökningen utav användarens bilder|Ej påbörjat|-|Hög|-|
+|2.3|Räkna ut tillökningen utav användarens följare|Ej påbörjat|-|Hög|-|
+|2.3|Räkna ut tillökningen utav användarens likes|Ej påbörjat|-|Hög|-|
+|2.4|Räkna ut användarens antal likes för de senaste 12 mån|Ej påbörjat|-|Hög|-|
+|2.4|Räkna ut användarens mest populära taggar|Ej påbörjat|-|Hög|-|
+
+### 3. Användarvänlighet och designkrav
+|ID|Krav|Status|Prio.|Beroenden|Användartest|
+|----|-------|---------|----------|----|------:|
+|3.1|Inloggningssida|Ej påbörjat|Hög|1.1||
+|3.2|Statistiksida|Ej påbörjat|Hög|||
+|3.3|Grafer över samlad data|Ej påbörjat|Hög|||
+|3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|||
+|3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|||
+
+### 4. Funktionella extra-krav
+|ID|Krav|Status|Tester|Prio.|Beroenden|
+|----|-------|----------|----------|----|----------:|
+|4.1|Visa användarens relationer|Klart|-|Hög|-|
