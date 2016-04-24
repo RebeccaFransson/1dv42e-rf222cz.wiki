@@ -9,7 +9,7 @@
 |Dokumentation|Klassdiagram|Ej påbörjat|1 h| h||
 |Dokumentation|Skissa prototyp|Påbörjat|2 h|1 h||
 |Dokumentation|Kravspecifikation|Påbörjat|Oplanerat|0.5 h||
-|Dokumentation|Planera nästa iteration|Ej påbörjat|1 h|0.5 h||
+|Dokumentation|Planera nästa iteration|Klart|1 h|0.5 h||
 |Dokumentation|Skriva ny vision|Klart|Oplanerat|2 h||
 |**Sammanlagt**|||**20 h**|**25 h**|
 
@@ -39,10 +39,10 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 |Dokumentation|Skissa prototyp|Ej påbörjat|1 h| h||
 |Dokumentation|Projektplan|Klart|2 h|1 h||
 |Dokumentation|Tekniskspecifikation|Klart|1 h|1 h||
-|Dokumentation|Användningsfall|Ej påbörjat|1 h|1.5 h||
-|Dokumentation|Kravspecifikation|Ej påbörjat|2 h| h||
+|Dokumentation|Användningsfall|Klart|1 h|1.5 h||
+|Dokumentation|Kravspecifikation|Ej påbörjat|2 h|2 h||
 |Dokumentation|Planera nästa iteration|Klart|1 h|1 h||
-|**Sammanlagt**|||**23 h**|**10 h**|
+|**Sammanlagt**|||**23 h**|**12 h**|
 
 ###Avvikelser
 Stod inte ut med att jag var tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
