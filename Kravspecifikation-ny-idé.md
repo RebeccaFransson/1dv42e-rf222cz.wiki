@@ -27,6 +27,7 @@
 |3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|||
 |3.6|Laddnings scen|Ej påbörjat|Hög|||
 |3.7|Felmeddelanden|Ej påbörjat|Hög|||
+|3.7|About-sida, snygg animation|Ej påbörjat|Hög|||
 
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
