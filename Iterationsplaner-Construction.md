@@ -6,6 +6,7 @@
 |Implementera|Redux arkitektur|Påbörjat|4 h| h||
 |Dokumentation|Arkitekturdokument|Påbörjat|1 h| h||
 |Dokumentation|Testdokument|Påbörjat|2 h| h||
+|**Sammanlagt**|||**19 h**|** h**|
 
 ####Mål
 * Applikationens arkitektur  följer Redux
