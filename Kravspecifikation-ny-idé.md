@@ -1,7 +1,7 @@
 ### 1. Baskrav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|1.1|Inloggningssystem|Klart|-|Hög|-|
+|1.1|Inloggning-/utloggningsystem|Klart|-|Hög|-|
 |1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Ej påbörjat|-|Hög|-|
 |1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Ej påbörjat|-|Hög|-|
 |1.4|Spara data om användaren i mongoDB|Ej påbörjat|-|Hög|-|
