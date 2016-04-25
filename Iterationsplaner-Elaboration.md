@@ -33,8 +33,9 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 #Iteration 4 v. 16 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|Flux, Redux|Påbörjat|3 h|3 h||
+|Studera|Flux, Redux|Påbörjat|3 h|5 h||
 |Implementation|Inloggningssystem|Påbörjat|8 h|2 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Design|About-sida|Påbörjat|Oplanerat|2 h|[3.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|Inloggningssystem|Påbörjat|4 h|2.5 h|[3.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Skissa prototyp|Ej påbörjat|1 h| h||
 |Dokumentation|Projektplan|Klart|2 h|1 h||
@@ -42,9 +43,13 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 |Dokumentation|Användningsfall|Klart|1 h|1.5 h||
 |Dokumentation|Kravspecifikation|Ej påbörjat|2 h|2 h||
 |Dokumentation|Planera nästa iteration|Klart|1 h|1 h||
-|**Sammanlagt**|||**23 h**|**14 h**|
+|**Sammanlagt**|||**23 h**|**18 h**|
+
+###Mål
+* Komma igång med nya projektet
 
 ###Avvikelser
 Stod inte ut med att jag var tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
 
-Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube.
+Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube. Att sedan implementera Redux tog något längre tid än planerat då jag valde att följa hela youtube-serien och koda samtidigt.
+
