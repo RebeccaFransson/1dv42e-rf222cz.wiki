@@ -4,6 +4,7 @@
 * [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall-ny-id%C3%A9)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista-ny-id%C3%A9)
+* [Mjukvaruarkitektur](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Mjukvaruarkitektur)
 
 
 ##Iterationsplaner och tidsrapporter
