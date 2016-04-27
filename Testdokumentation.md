@@ -3,16 +3,20 @@ Mindre manuella tester utföra hela tiden under implementationens gång. När en
 
 Användartester utförs och dokumenteras cirka en gång i veckan. Detta genom att låta en utomstående person testa applikationen och säga sina synpunkter.
 
-##Manuellatester
+En gång i veckan testas också alla dokumenterade manuella tester igen för att försäkra sig om att all implementerad funktionalitet fortfarande fungerar.
 
-##Användartester
-#####1.1 About-sida
+##1 Användartester 
+#####1.1 About-sida - 2016-04-27
 Applikationen testades utav Oscar Nordquist. Oscar har höga kunskaper om att använda sig utav datorer. Oscar studerar till webbprogrammerare på linneuniversitetet. Han är också intresserad utav design.
 
 Jag frågade Oscar om han hade några synpunkter på min About-sida som skickas ner halvvägs från webbläsarfönstrets topp.
 Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta about-sidan skickas ner hela vägen över hela webbläsarfönstret och göra det som är bakom suddigt. Detta ska implementeras denna veckan vid tid över.
 
-2016-04-27
-
 #####1.2
 
+
+##2 Manuellatester
+#####2.1 Inloggning - 2016-04-25
+Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i state och appliaktionen visade inloggnings-sidan.
+
+#####2.2 About-sida animation - 2016-04-27
