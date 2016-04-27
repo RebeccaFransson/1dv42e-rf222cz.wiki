@@ -5,7 +5,7 @@
 |1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Ej påbörjat|-|Hög|-|
 |1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Ej påbörjat|-|Hög|-|
 |1.4|Spara data om användaren i mongoDB|Ej påbörjat|-|Hög|-|
-|1.5|Responsiv för dator/surfplatta skärmar|Ej påbörjat|-|Hög|-|
+|1.5|Redux arkitektur|Klart|-|Hög|-|
 
 ### 2. Statistik krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
@@ -20,14 +20,14 @@
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Prio.|Beroenden|Användartest|
 |----|-------|---------|----------|----|------:|
-|3.1|Inloggningssida|Ej påbörjat|Hög|1.1||
-|3.2|Statistiksida|Ej påbörjat|Hög|||
-|3.3|Grafer över samlad data|Ej påbörjat|Hög|||
-|3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|||
-|3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|||
+|3.1|Inloggning/utloggning|Påbörjat|Hög|1.1||
+|3.2|Statistiksida|Ej påbörjat|Hög|1.2||
+|3.3|Grafer över samlad data|Ej påbörjat|Hög|1.2||
+|3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|1.2, 3.3||
+|3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|1.2, 3.3||
 |3.6|Laddnings scen|Ej påbörjat|Hög|||
 |3.7|Felmeddelanden|Ej påbörjat|Hög|||
-|3.7|About-sida, snygg animation|Ej påbörjat|Hög|||
+|3.7|About-sida, med animation|Påbörjat|Hög|||
 
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
