@@ -33,7 +33,8 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 #Iteration 4 v. 16 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|Flux, Redux|Påbörjat|3 h|5 h||
+|Studera|Flux, Redux|Klart|3 h|3 h||
+|Implementera|Redux|Klart|Oplanerat|2 h|[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementation|Inloggningssystem|Klart|8 h|2 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementation|Utloggning|Påbörjat|Oplanerat|2 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|About-sida|Klart|Oplanerat|4 h|[3.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
@@ -52,5 +53,9 @@ Denna veckan hade som fokus att minska riskerna med projektet. Istället inträf
 ###Avvikelser
 Stod inte ut med att jag var tvungen att skriva in kommandot "gulp" varje gång jag hade förändrat något i min kod. Därför gick jag tillbaka till webpack, dock fungerade detta inte med Auth0, men efter lite googlande löste jag det genom att lägga till några nya npm.
 
-Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube. Att sedan implementera Redux tog något längre tid än planerat då jag valde att följa hela youtube-serien och koda samtidigt.
+Studerade mycket Redux för att få en bra arkitektur på mitt projekt, såg en [tuturial video](https://www.youtube.com/playlist?list=PLQDnxXqV213JJFtDaG0aE9vqvp6Wm7nBg) på youtube. Då jag hade tid över från inloggniings-sidan valde jag att implementera Redux också. Detta gjorde jag samtidigt som jag följde youtube-serien. 
+
+Jag påbörjade också utloggningen, den skulle inte vara så svår. Men det finns en bugg i den där efter x-antal omladdningar utav sidan så kommer på något vis Auth0 ihåg vilken Instagram som användaren har loggat in med på datorn och loggar in användaren igen.
+
+När jag påbörjade designen så fastade jag vid animationerna på About-sidan. Jag är ingen webbdesigner och det märks men det är något jag vill lära mig och därför ska jag använda en del animationer i mitt projekt.
 
