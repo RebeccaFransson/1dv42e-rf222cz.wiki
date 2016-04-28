@@ -15,6 +15,7 @@
 
 ##Skisser
 * [Första skisser - 13/4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-13-4)
+* [Andra skisser ny idé - 28/4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-28-4)
 
 
 
