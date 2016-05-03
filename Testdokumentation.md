@@ -19,4 +19,5 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 #####2.1 Inloggning - 2016-04-25
 Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i state och appliaktionen visade inloggnings-sidan.
 
-#####2.2 About-sida animation - 2016-04-27
+#####2.2 Användarens profil kommer över till servern - 2016-05-02
+Testade att skicka över användarens profil till serven. Detta fungerade efter några olika test med flera olika lösningar.
