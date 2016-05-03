@@ -8,9 +8,9 @@
 |Studera, ladda ned|MongoDB|Klart|Oplanerat|1 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Göra API anrop till Instagram|Ej påbörjat|3 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Dokumentation|Arkitekturdokument|Påbörjat|1 h|1 h||
-|Dokumentation|Testdokument|Påbörjat|2 h|2 h||
+|Dokumentation|Testdokument|Påbörjat|2 h|3 h||
 |Dokumentation|Skissa på prototyp|Klart|1 h|1 h||
-|**Sammanlagt**|||**20 h**|**16 h**|
+|**Sammanlagt**|||**20 h**|**17 h**|
 
 ####Mål
 * Startsidans design är färdigställd
