@@ -32,4 +32,9 @@
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|4.1|Visa användarens relationer|Klart|-|Hög|-|
+|4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|-|Hög|-|
+
+### 5. Funktionella extra-krav
+|ID|Krav|Status|Tester|Prio.|Beroenden|
+|----|-------|----------|----------|----|----------:|
+|5.1|Visa användarens relationer|ej påbörjat|-|Medel|-|
