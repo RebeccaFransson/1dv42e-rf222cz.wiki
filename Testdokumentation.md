@@ -21,3 +21,9 @@ Testade att autentisera sig till Instagram genom Auth0. Det fungerade och använ
 
 #####2.2 Användarens profil kommer över till servern - 2016-05-02
 Testade att skicka över användarens profil till serven. Detta fungerade efter några olika test med flera olika lösningar.
+
+#####2.3 Utloggning - 2016-05-05
+Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
+
+#####2.4 Spara profiler
+Användarens profil sparas i mongoDB.
