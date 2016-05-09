@@ -26,4 +26,6 @@ Testade att skicka över användarens profil till serven. Detta fungerade efter 
 Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
 
 #####2.4 Spara profiler
-Användarens profil sparas i mongoDB.
+Användarens profil sparas i mongoDB när jag med hjälp utan paketet mongoose sparade data.
+
+#####2.5 Hämta sparad data från mongodb.
