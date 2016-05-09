@@ -36,6 +36,7 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Dokumentation|Uppdatera risklistan|Klart|1 h|0.5 h||
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
 |Implementera|Göra API anrop till Instagram|Ej påbörjat|3 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Räkna ut statistik|Ej påbörjat|13 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Räkna ut statistik|Ej påbörjat|11 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Logga ut|Ej påbörjat|2 h| h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Kommentera kod|Ej påbörjat|2 h| h||
 |**Sammanlagt**|||**20 h**|**1.5h**|
