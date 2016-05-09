@@ -1,7 +1,8 @@
 #Nya idén
 * [Visionsdokument ny idé](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Visionsdokument-ny-id%C3%A9)
 * [Projektplan](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Projektplan-ny-id%C3%A9)
-* [Tekniskspecifkation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
+* [Kravspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)
+* [Tekniskspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall-ny-id%C3%A9)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista-ny-id%C3%A9)
 * [Mjukvaruarkitektur](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Mjukvaruarkitektur)
