@@ -7,3 +7,4 @@ Datumet uppdateras samtidigt som risken.
 |Servern uppdaterar statisk en gång i veckan på inaktiva användare|Alla|4|3|App förlorar halva poängen. Jag skulle vara tvungen att komma på någon ny funktionalitet|Ej påbörjad|5/5|
 |Spara användarens statistik|Alla|2|4|App försämras men skulle ändå gå att använda. Komma på ny funktionalitet|Påbörjad|5/5|
 |Professionellt utseende|Alla|3|4|Ta hjälp utav en designer|Ej påbörjad|5/5|
+|Statistik går ej att räkna ut|Alla|3|4|Ta hjälp av en utomstående programmerare|Påbörjad|9/5|
