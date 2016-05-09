@@ -37,6 +37,11 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
 |Implementera|Göra API anrop till Instagram|Ej påbörjat|3 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Räkna ut statistik|Ej påbörjat|11 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Fixa mongoDB + auth0|Påbörjat|Oplanerat|2 h||
 |Implementera|Logga ut|Ej påbörjat|2 h| h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Kommentera kod|Ej påbörjat|2 h| h||
 |**Sammanlagt**|||**20 h**|**1.5h**|
+
+####Avvikelser
+När jag skulle börja hämta en användare från databasen hade jag sparat användaren varje gång den loggat in, detta gjorde att det fanns några dubbletter i db. Därför valde jag att radera db och börja om, men då uppstod ett problem som gjorde att jag inte kunde öppna db längre. Jag fick söka runt efter några svar och hittade ganska snabbt en lösning. 
+När jag sedan skulle skicka över access_token till server-sidan började det större problemet. Jag var tvungen att ändra en hel del i min kod och tillslut fungerade inte längre Auth0.
