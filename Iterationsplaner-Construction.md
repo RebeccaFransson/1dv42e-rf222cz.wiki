@@ -35,13 +35,13 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Dokumentation|Färdigställa arkitekturdokument|Klart|0.5 h|0.5 h||
 |Dokumentation|Uppdatera risklistan|Klart|1 h|0.5 h||
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
-|Implementera|Hämta sparad användare|Påbörjat|4 h|2 h|[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Hämta sparad användare|Klart|4 h|2 h|[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Göra API anrop till Instagram|Påbörjat|3 h|4 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Räkna ut statistik|Påbörjat|7 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Spara ny hämtad statistik i array|Påbörjat|7 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Fixa mongoDB + auth0|Klart|Oplanerat|3 h||
 |Implementera|Logga ut|Påbörjat|2 h|0.5 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Kommentera kod|Ej påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**11h**|
+|**Sammanlagt**|||**20 h**|**13h**|
 
 ####Avvikelser
 När jag skulle börja hämta en användare från databasen hade jag sparat användaren varje gång den loggat in, detta gjorde att det fanns några dubbletter i db. Därför valde jag att radera db och börja om, men då uppstod ett problem som gjorde att jag inte kunde öppna db längre. Jag fick söka runt efter några svar och hittade ganska snabbt en lösning. 
