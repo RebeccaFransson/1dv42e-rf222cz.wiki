@@ -5,7 +5,8 @@
 |1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Ej påbörjat|-|Hög|-|
 |1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Ej påbörjat|-|Hög|-|
 |1.4|Spara data om användaren i mongoDB|Påbörjat|[2.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.5|Redux arkitektur|Klart|-|Hög|-|
+|1.5|Hämta data om användaren från mongoDB|Påbörjat|[2.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.6|Redux arkitektur|Klart|-|Hög|-|
 
 ### 2. Statistik krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
