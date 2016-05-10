@@ -35,8 +35,9 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Dokumentation|Färdigställa arkitekturdokument|Klart|0.5 h|0.5 h||
 |Dokumentation|Uppdatera risklistan|Klart|1 h|0.5 h||
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
+|Implementera|Hämta sparad användare|Påbörjat|4 h|2 h|[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Göra API anrop till Instagram|Påbörjat|3 h|4 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Räkna ut statistik|Påbörjat|11 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Räkna ut statistik|Påbörjat|7 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Fixa mongoDB + auth0|Klart|Oplanerat|3 h||
 |Implementera|Logga ut|Påbörjat|2 h|0.5 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Kommentera kod|Ej påbörjat|2 h| h||
@@ -47,4 +48,4 @@ När jag skulle börja hämta en användare från databasen hade jag sparat anv�
 
 När jag sedan skulle skicka över access_token till server-sidan började det större problemet. Jag var tvungen att ändra en hel del i min kod och tillslut fungerade inte längre Auth0. Efter jag skrivit om mycket utav koden fick jag det att fungera igen, och bättre än innan till och med! 
 
-Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att göra api-förfrågningar mot instagram. kanske måste byta från Auth0 och göra min egen autentisering? 
+Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att göra api-förfrågningar mot instagram. kanske måste byta från Auth0 och göra min egen autentisering? Hittade lösningen efter jag kollat runt två timmar, visade sig att jag letade för tidigt i koden.
