@@ -5,6 +5,8 @@ Användartester utförs och dokumenteras cirka en gång i veckan. Detta genom at
 
 En gång i veckan testas också alla dokumenterade manuella tester igen för att försäkra sig om att all implementerad funktionalitet fortfarande fungerar.
 
+I kravspecifikationen kan man se om kravet har blivit testat och vilket krav som tillhör vilken test.
+
 ##1 Användartester 
 #####1.1 About-sida - 2016-04-27
 Applikationen testades utav Oscar Nordquist. Oscar har höga kunskaper om att använda sig utav datorer. Oscar studerar till webbprogrammerare på linneuniversitetet. Han är också intresserad utav design.
