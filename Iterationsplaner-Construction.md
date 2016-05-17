@@ -63,7 +63,8 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 |Implementera|Räkna ut statistik|Ej påbörjat|15 h| h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Topp tio utav användarens populäraste bilder|Ej påbörjat|4 h| h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Servern uppdaterar sparad statistik en gång i veckan|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|**Sammanlagt**|||**27.5 h**|**h**|
+|Implementera|Hämta redan existerande användare (igen)|Påbörjat|Oplanerat|2 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|**Sammanlagt**|||**27.5 h**|**2 h**|
 
 ####Mål
 Målet denna vecka är att få klart det stora hela med applikationen. I slutet utav veckan ska applikationen vara klar med rätt hårda kanter, så veckan därefter kan finslipningen påbörjas. På så sätt så finns det en fungerade applikation som något skulle hända och en stor försening skulle ske.
