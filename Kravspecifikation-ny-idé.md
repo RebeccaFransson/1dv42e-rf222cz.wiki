@@ -34,8 +34,9 @@
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|-|Hög|-|
+|4.2|Visa användarens relationer|ej påbörjat|-|Medel|-|
 
-### 5. Funktionella extra-krav
+### 5. Icke funktionella krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|5.1|Visa användarens relationer|ej påbörjat|-|Medel|-|
+|5.1|Spara data på serven så inga onödiga API anrop behövs göras|ej påbörjat|-|Medel|-|
