@@ -31,3 +31,13 @@ Testade att logga ut. När användaren klickar på logga ut knappen så raderas 
 Användarens profil sparas i mongoDB när jag med hjälp utan paketet mongoose sparade data.
 
 #####2.5 Hämta sparad data från mongodb.
+Användarens sparade profil och statistik hämtades från mongoDB med hjälp utav paketet mongoose.
+
+#####2.6 Promises
+Promises fungerar på:
+* Hämta sparad användare
+* Hämta information från API-anrop till Instagram
+
+####2.7 Uppdatera sparad användare
+Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
+
