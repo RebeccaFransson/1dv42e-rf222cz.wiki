@@ -2,18 +2,18 @@
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |1.1|Inloggning-/utloggningsystem|Klart|[2.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Ej påbörjat|-|Hög|-|
-|1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Ej påbörjat|-|Hög|-|
-|1.4|Spara data om användaren i mongoDB|Påbörjat|[2.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.5|Hämta data om användaren från mongoDB|Påbörjat|[2.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Påbörjat|-|Hög|-|
+|1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Påbörjat|-|Hög|-|
+|1.4|Spara/uppdatera data om användaren i mongoDB|Påbörjat|[2.4, 2.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.5|Hämta data om användaren från mongoDB|Påbörjat|[2.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.6|Redux arkitektur|Klart|-|Hög|-|
 
 ### 2. Statistik krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |2.1|Räkna ut användarens populäraste bild|Ej påbörjat|-|Hög|-|
-|2.2|Räkna ut tillökningen utav användarens bilder|Ej påbörjat|-|Hög|-|
-|2.3|Räkna ut tillökningen utav användarens följare|Ej påbörjat|-|Hög|-|
+|2.2|Räkna ut tillökningen utav användarens bilder|Klart|-|Hög|-|
+|2.3|Räkna ut tillökningen utav användarens följare|Klart|-|Hög|-|
 |2.3|Räkna ut tillökningen utav användarens likes|Ej påbörjat|-|Hög|-|
 |2.4|Räkna ut användarens antal likes för de senaste 12 mån|Ej påbörjat|-|Hög|-|
 |2.4|Räkna ut användarens mest populära taggar|Ej påbörjat|-|Hög|-|
