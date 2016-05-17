@@ -70,4 +70,4 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 Målet denna vecka är att få klart det stora hela med applikationen. I slutet utav veckan ska applikationen vara klar med rätt hårda kanter, så veckan därefter kan finslipningen påbörjas. På så sätt så finns det en fungerade applikation som något skulle hända och en stor försening skulle ske.
 
 ####Avvikelser
-När en användare loggar in skall servern kolla om den redan finns i db redan. Dock så uppstod ett problem och mongoose `find()` function retunerar inget längre. Det är konstigt då din gjorde det innan.
+När en användare loggar in skall servern kolla om den redan finns i db redan. Dock så uppstod ett problem och mongoose `find()` function retunerar inget längre. Det är konstigt då din gjorde det innan. Men det visade sig att min commandotaolk där jag hade öppnat mongoDB hade hängt sig. Suck. 
