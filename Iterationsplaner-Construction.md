@@ -64,10 +64,10 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 |Implementera|Räkna ut statistik|Ej påbörjat|11 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Skapa räknande array med Media, följare och de användarens följer|Klart|↑|2 h||
 |Implementera|Topp tio utav användarens populäraste bilder|Påbörjat|4 h|4 h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Design|Topp tio utav användarens populäraste bilder|Ej påbörjat|4 h| h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Design|Topp tio utav användarens populäraste bilder|Ej påbörjat|4 h|1 h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Servern uppdaterar sparad statistik en gång i veckan|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Hämta redan existerande användare (igen), uppdatera och spara ny användare|Klart|Oplanerat|3 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|**Sammanlagt**|||**28 h**|**11 h**|
+|**Sammanlagt**|||**28 h**|**12 h**|
 
 ####Mål
 Under de två förra construction veckorna var jag nere och hälsade på min familj i skåne då jag skulle iväg och tävla med hästen. Detta medförde att jag inte la lika mycket tid som jag hade behövt under de två veckorna. Detta skall tasd igen under denna sista construction veckan.
