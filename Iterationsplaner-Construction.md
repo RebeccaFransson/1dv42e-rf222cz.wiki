@@ -57,8 +57,8 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 #Iteration 7 v. 19 **Construction**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Dokumentation|Uppdatera risklistan|Ej påbörjat|1 h| h||
-|Dokumentation|Uppdatera kravspec.|Ej påbörjat|0.5 h| h||
+|Dokumentation|Uppdatera risklistan|Påbörjat|1 h|0.5 h||
+|Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
 |Dokumentation|Skisser|Klart|0.5 h|0.5 h||
 |Dokumentation|Testdokumentation|Påbörjat|2 h|1 h||
 |Implementera|Räkna ut statistik|Ej påbörjat|15 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
@@ -66,7 +66,7 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 |Implementera|Topp tio utav användarens populäraste bilder|Ej påbörjat|4 h| h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Servern uppdaterar sparad statistik en gång i veckan|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Hämta redan existerande användare (igen), uppdatera och spara ny användare|Klart|Oplanerat|4 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|**Sammanlagt**|||**28 h**|**7.5 h**|
+|**Sammanlagt**|||**28 h**|**8 h**|
 
 ####Mål
 Under de två förra construction veckorna var jag nere och hälsade på min familj i skåne då jag skulle iväg och tävla med hästen. Detta medförde att jag inte la lika mycket tid som jag hade behövt under de två veckorna. Detta skall tasd igen under denna sista construction veckan.
