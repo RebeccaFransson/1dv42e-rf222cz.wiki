@@ -67,7 +67,8 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 |**Sammanlagt**|||**27.5 h**|**4 h**|
 
 ####Mål
-Målet denna vecka är att få klart det stora hela med applikationen. I slutet utav veckan ska applikationen vara klar med rätt hårda kanter, så veckan därefter kan finslipningen påbörjas. På så sätt så finns det en fungerade applikation som något skulle hända och en stor försening skulle ske.
+Under de två förra construction veckorna var jag nere och hälsade på min familj i skåne då jag skulle iväg och tävla med hästen. Detta medförde att jag inte la lika mycket tid som jag hade behövt under de två veckorna. Detta skall tasd igen under denna sista construction veckan.
+Målet denna vecka är att få klart det stora delar utav applikationen. I slutet utav veckan ska applikationen vara klar med några mindre buggar, så veckan därefter kan finslipningen påbörjas. På så sätt så finns det en fungerade applikation som något skulle hända och en stor försening skulle ske.
 
 ####Avvikelser
 När en användare loggar in skall servern kolla om den redan finns i db redan. Dock så uppstod ett problem och mongoose `find()` function retunerar inget längre. Det är konstigt då din gjorde det innan. Men det visade sig att min commandotaolk där jag hade öppnat mongoDB hade hängt sig. Suck. 
