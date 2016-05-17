@@ -6,6 +6,7 @@
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall-ny-id%C3%A9)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista-ny-id%C3%A9)
 * [Mjukvaruarkitektur](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Mjukvaruarkitektur)
+* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
 
 
 ##Iterationsplaner och tidsrapporter
@@ -28,4 +29,3 @@
 * [Testdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista)
 * [Användningsfall](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Anv%C3%A4ndningsfall)
-* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
