@@ -37,11 +37,11 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
 |Implementera|Hämta sparad användare|Klart|4 h|2 h|[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Göra API anrop till Instagram|Påbörjat|3 h|4 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Spara ny hämtad statistik i array|Påbörjat|7 h|2 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Spara ny hämtad statistik i array|Påbörjat|7 h|6 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Fixa mongoDB + auth0|Klart|Oplanerat|3 h||
 |Implementera|Logga ut|Påbörjat|2 h|0.5 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Kommentera kod|Ej påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**13 h**|
+|**Sammanlagt**|||**20 h**|**17 h**|
 
 ####Mål 
 Milstolpen som jag måste komma förbi denna veckan är att kunna hämta och spara information(+statistik) om användaren till databasen. På så sätt är det stora arbetet med applikationen igång och kan avslutas veckan där på.
@@ -69,3 +69,4 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 Målet denna vecka är att få klart det stora hela med applikationen. I slutet utav veckan ska applikationen vara klar med rätt hårda kanter, så veckan därefter kan finslipningen påbörjas. På så sätt så finns det en fungerade applikation som något skulle hända och en stor försening skulle ske.
 
 ####Avvikelser
+När en användare loggar in skall servern kolla om den redan finns i db redan. Dock så uppstod ett problem och mongoose `find()` function retunerar inget längre. Det är konstigt då din gjorde det innan.
