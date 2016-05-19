@@ -1,4 +1,5 @@
 ### 1. Baskrav
+Baskraven är de viktigaste kraven, och måste vara klara innan applikationen kan räknas som färdig.
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |1.1|Inloggning-/utloggningsystem|Klart|[2.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
@@ -9,6 +10,7 @@
 |1.6|Redux arkitektur|Klart|-|Hög|-|
 
 ### 2. Statistik krav
+De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha minst tre utav dessa innan den kan räknas som färdig.
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |2.1|Räkna ut användarens populäraste bild|Påbörjat|-|Hög|-|
@@ -36,7 +38,8 @@
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|-|Hög|-|
-|4.2|Visa användarens relationer|ej påbörjat|-|Medel|-|
+|4.2|Felmeddelande när applikationen är offline|ej påbörjat|-|Medel|-|
+|4.3|Visa användarens relationer|ej påbörjat|-|Låg|-|
 
 ### 5. Icke funktionella krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
