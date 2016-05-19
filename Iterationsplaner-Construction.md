@@ -68,7 +68,7 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 |Implementera|Servern uppdaterar sparad statistik en gång i veckan|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Cacha data på servern|Ej påbörjat|5 h| h|[5.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Hämta redan existerande användare (igen), uppdatera och spara ny användare|Klart|Oplanerat|3 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Slideshow|Påbörjat|4 h|3 h||
+|Implementera|Slideshow|Påbörjat|4 h|4 h||
 |**Sammanlagt**|||**28 h**|**12 h**|
 
 ####Mål
