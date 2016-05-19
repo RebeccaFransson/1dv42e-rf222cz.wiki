@@ -19,10 +19,11 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 
 ##2 Manuellatester
 #####2.1 Inloggning
-2016-04-25 - Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i state och appliaktionen visade inloggnings-sidan.
+2016-04-25 - Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i React State och applikationen visade inloggnings-sidan.
+![save_profile](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_profile.png)
 
 #####2.2 Användarens profil kommer över till servern
-2016-05-02 - Testade att skicka över användarens profil till serven. Detta fungerade efter några olika test med flera olika lösningar.
+2016-05-02 - Testade att skicka över användarens profil till serven. Detta fungerade bäst med ett ajax-anrop efter några test med olika lösningar.
 
 #####2.3 Utloggning 
 2016-05-05 - Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
@@ -41,5 +42,11 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 #####2.7 Uppdatera sparad användare 
 2016-05-17 - Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
 
-#####2.8 Hämta och skriv ut top tolv bilder
-2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skcikas till klienten som skriver ut dem och hur många likes bilden har
+#####2.8 Spara användarens token
+När användaren loggar in sparas dess id_token för Auth0 i React State.
+![save_tokens](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_tokens.png)
+
+#####2.9 Hämta och skriv ut top tolv bilder
+2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skickas till klienten där bilderna först sparas i React State och skrivs sedan ut.
+![save_stats](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_statistics.png)
+
