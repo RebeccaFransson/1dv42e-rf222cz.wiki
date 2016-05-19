@@ -21,14 +21,16 @@
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Prio.|Beroenden|Användartest|
 |----|-------|---------|----------|----|------:|
-|3.1|Inloggning/utloggning|Påbörjat|Hög|1.1||
-|3.2|Statistiksida|Ej påbörjat|Hög|1.2||
+|3.1|Inloggning/utloggning|Klart|Hög|1.1||
+|3.2|Statistiksida|Påbörjat|Hög|1.2||
 |3.3|Grafer över samlad data|Ej påbörjat|Hög|1.2||
 |3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|1.2, 3.3||
 |3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|1.2, 3.3||
 |3.6|Laddnings scen|Påbörjat|Hög|||
 |3.7|Felmeddelanden|Ej påbörjat|Hög|||
-|3.7|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.8|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.9|Ruta, t vänster, med profil-information|Ej påbörjat|Hög|||
+
 
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
