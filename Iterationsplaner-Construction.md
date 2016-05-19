@@ -39,7 +39,7 @@ Fortfarande inte fixat problemet som uppstår när man loggar ut, tror jag har e
 |Implementera|Göra API anrop till Instagram|Påbörjat|3 h|4 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Spara ny hämtad statistik i array|Påbörjat|7 h|6 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Fixa mongoDB + auth0|Klart|Oplanerat|3 h||
-|Implementera|Logga ut|Påbörjat|2 h|0.5 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Logga ut|Klart|2 h|0.5 h|[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Kommentera kod|Ej påbörjat|2 h| h||
 |**Sammanlagt**|||**20 h**|**17 h**|
 
