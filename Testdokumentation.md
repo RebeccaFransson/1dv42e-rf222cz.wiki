@@ -27,6 +27,8 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 
 #####2.3 Utloggning 
 2016-05-05 - Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
+2016-05-17 - Ändrade `window.location.hash` och på så sätt kunde användaren inte ladda om sidan och fortfarande ha kvar sitt token_id.
+![logout](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/logout.png)
 
 #####2.4 Spara profiler 
 2016-05-10 - Användarens profil sparas i mongoDB när jag med hjälp utan paketet mongoose sparade data.
@@ -49,4 +51,3 @@ När användaren loggar in sparas dess id_token för Auth0 i React State.
 #####2.9 Hämta och skriv ut top tolv bilder
 2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skickas till klienten där bilderna först sparas i React State och skrivs sedan ut.
 ![save_stats](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_statistics.png)
-
