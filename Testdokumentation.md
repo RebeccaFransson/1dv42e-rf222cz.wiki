@@ -18,26 +18,28 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 
 
 ##2 Manuellatester
-#####2.1 Inloggning - 2016-04-25
-Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i state och appliaktionen visade inloggnings-sidan.
+#####2.1 Inloggning
+2016-04-25 - Testade att autentisera sig till Instagram genom Auth0. Det fungerade och användarens profil sparades i state och appliaktionen visade inloggnings-sidan.
 
-#####2.2 Användarens profil kommer över till servern - 2016-05-02
-Testade att skicka över användarens profil till serven. Detta fungerade efter några olika test med flera olika lösningar.
+#####2.2 Användarens profil kommer över till servern
+2016-05-02 - Testade att skicka över användarens profil till serven. Detta fungerade efter några olika test med flera olika lösningar.
 
-#####2.3 Utloggning - 2016-05-05
-Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
+#####2.3 Utloggning 
+2016-05-05 - Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
 
-#####2.4 Spara profiler
-Användarens profil sparas i mongoDB när jag med hjälp utan paketet mongoose sparade data.
+#####2.4 Spara profiler 
+2016-05-10 - Användarens profil sparas i mongoDB när jag med hjälp utan paketet mongoose sparade data.
 
-#####2.5 Hämta sparad data från mongodb.
-Användarens sparade profil och statistik hämtades från mongoDB med hjälp utav paketet mongoose.
+#####2.5 Hämta sparad data från mongodb. 
+2016-05-10 - Användarens sparade profil och statistik hämtades från mongoDB med hjälp utav paketet mongoose.
 
-#####2.6 Promises
-Promises fungerar på:
+#####2.6 Promises 
+2016-05-12 - Promises fungerar på:
 * Hämta sparad användare
 * Hämta information från API-anrop till Instagram
 
-####2.7 Uppdatera sparad användare
-Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
+#####2.7 Uppdatera sparad användare 
+2016-05-17 - Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
 
+#####2.8 Hämta och skriv ut top tolv bilder
+2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skcikas till klienten som skriver ut dem och hur många likes bilden har
