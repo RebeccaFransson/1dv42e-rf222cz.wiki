@@ -5,9 +5,9 @@ Baskraven är de viktigaste kraven, och måste vara klara innan applikationen ka
 |----|-------|----------|----------|----|----------:|
 |1.1|Inloggning-/utloggningsystem|Klart|[2.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Påbörjat|-|Hög|-|
-|1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Påbörjat|[2.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.4|Spara/uppdatera data om användaren i mongoDB|Påbörjat|[2.4, 2.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.5|Hämta data om användaren från mongoDB|Påbörjat|[2.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.3|Visa topp tio utav användarens populäraste bilder alltid/i år|Klart-ish|[2.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.4|Spara/uppdatera data om användaren i mongoDB|Klart|[2.4, 2.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.5|Hämta data om användaren från mongoDB|Klart|[2.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.6|Redux arkitektur|Klart|-|Hög|-|
 
 ### 2. Statistik krav
