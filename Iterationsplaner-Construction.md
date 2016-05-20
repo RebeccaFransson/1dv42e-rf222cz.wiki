@@ -57,19 +57,19 @@ Tydligen så ger Auth0 mig ett annat access_token än det jag behöver för att 
 #Iteration 7 v. 19 **Construction**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Dokumentation|Uppdatera risklistan|Påbörjat|1 h|0.5 h||
+|Dokumentation|Uppdatera risklistan|Klart|1 h|0.5 h||
 |Dokumentation|Uppdatera kravspec.|Klart|0.5 h|0.5 h||
 |Dokumentation|Skisser|Klart|0.5 h|0.5 h||
-|Dokumentation|Testdokumentation|Påbörjat|2 h|1 h||
-|Implementera|Räkna ut statistik|Ej påbörjat|7 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Dokumentation|Testdokumentation|Klart|2 h|2 h||
+|Implementera|Räkna ut statistik|Påbörjat|7 h|2 h|[1.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Skapa räknande array med Media, följare och de användarens följer|Klart|↑|2 h||
-|Implementera|Topp tio utav användarens populäraste bilder|Påbörjat|4 h|4 h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Topp tio utav användarens populäraste bilder|Klart|4 h|5.5 h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Design|Topp tio utav användarens populäraste bilder|Påbörjat|4 h|2 h|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Servern uppdaterar sparad statistik en gång i veckan|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
-|Implementera|Cacha data på servern|Ej påbörjat|5 h| h|[5.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
+|Implementera|Cacha data på servern|Klart |5 h|4 h|[5.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Hämta redan existerande användare (igen), uppdatera och spara ny användare|Klart|Oplanerat|3 h|[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation)|
 |Implementera|Slideshow|Påbörjat|4 h|4 h||
-|**Sammanlagt**|||**28 h**|**19.5 h**|
+|**Sammanlagt**|||**28 h**|**25 h**|
 
 ####Mål
 Under de två förra construction veckorna var jag nere och hälsade på min familj i skåne då jag skulle iväg och tävla med hästen. Detta medförde att jag inte la lika mycket tid som jag hade behövt under de två veckorna. Detta skall tasd igen under denna sista construction veckan.
@@ -77,3 +77,7 @@ Målet denna vecka är att få klart det stora delar utav applikationen. I slute
 
 ####Avvikelser
 När en användare loggar in skall servern kolla om den redan finns i db redan. Dock så uppstod ett problem och mongoose `find()` function retunerar inget längre. Det är konstigt då din gjorde det innan. Men det visade sig att min commandotaolk där jag hade öppnat mongoDB hade hängt sig. Suck. 
+
+Min "Top tio"-funktion går inte att genomföra på det viset som jag hade tänkt. Jag ville ha top tio utav användarens ALLA bilder. dock ger instagrams API en bara tillgång tio de 20 senaste bilderna. Detta gör att min funktion bara ger top tio utav de senaste 20 bilderna. Jag kanske ska göra om det till top tre istället eftersom detta problemet uppstod. Men jag väntar lite innan jag gör det och ser om jag kanske hittar någon annan lösning.
+
+Det tog längre tid med chachningen på serven då jag valde att omstrukturera min kod på server-sidan och då uppstod några problem som tog lite längre tid att lösa eftersom det var så sent på dagen.
