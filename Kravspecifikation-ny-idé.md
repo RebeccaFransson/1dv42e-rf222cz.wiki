@@ -1,5 +1,6 @@
 ### 1. Baskrav
 Baskraven är de viktigaste kraven, och måste vara klara innan applikationen kan räknas som färdig.
+
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |1.1|Inloggning-/utloggningsystem|Klart|[2.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
@@ -11,6 +12,7 @@ Baskraven är de viktigaste kraven, och måste vara klara innan applikationen ka
 
 ### 2. Statistik krav
 De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha minst tre utav dessa innan den kan räknas som färdig.
+
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |2.1|Räkna ut användarens populäraste bild|Påbörjat|-|Hög|-|
@@ -25,7 +27,7 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |----|-------|---------|----------|----|------:|
 |3.1|Inloggning/utloggning|Klart|Hög|1.1||
 |3.2|Statistiksida|Påbörjat|Hög|1.2||
-|3.3|Grafer över samlad data|Ej påbörjat|Hög|1.2||
+|3.3|Grafer över samlad data|Påbörjat|Hög|1.2||
 |3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|1.2, 3.3||
 |3.5|Animationer vid byte utav graf|Ej påbörjat|Hög|1.2, 3.3||
 |3.6|Laddnings scen|Påbörjat|Hög|||
