@@ -35,6 +35,8 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 
 #####2.5 Hämta sparad data från mongodb. 
 2016-05-10 - Användarens sparade profil och statistik hämtades från mongoDB med hjälp utav paketet mongoose.
+2016-05-19 - Efter omstrukturering utav koden på serversidan fungerade ej test 2.5 längre. 
+2016-05-20 - Efter att ha bytt ut några variabler som döptes om fungerar nu test 2.5 igen.
 
 #####2.6 Promises 
 2016-05-12 - Promises fungerar på:
@@ -43,6 +45,8 @@ Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta abou
 
 #####2.7 Uppdatera sparad användare 
 2016-05-17 - Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
+2016-05-19 - Efter omstrukturering utav koden på serversidan fungerade ej test 2.7 längre.
+2016-05-20 - Efter att ha bytt ut några variabler som döptes om fungerar nu test 2.7 igen. 
 
 #####2.8 Spara användarens token
 När användaren loggar in sparas dess id_token för Auth0 i React State.
@@ -51,3 +55,7 @@ När användaren loggar in sparas dess id_token för Auth0 i React State.
 #####2.9 Hämta och skriv ut top tolv bilder
 2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skickas till klienten där bilderna först sparas i React State och skrivs sedan ut.
 ![save_stats](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_statistics.png)
+
+#####2.9 Byt slide med knappar
+2016-05-19 - Genom att klicka på nästa/föregående-knapparna ändras React State och en "slide" blir osynlig och en annan bli aktiv.
+![toggle_prev_next](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/toggle_prev_next.png)
