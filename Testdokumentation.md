@@ -59,3 +59,6 @@ När användaren loggar in sparas dess id_token för Auth0 i React State.
 #####2.9 Byt slide med knappar
 2016-05-19 - Genom att klicka på nästa/föregående-knapparna ändras React State och en "slide" blir osynlig och en annan bli aktiv.
 ![toggle_prev_next](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/toggle_prev_next.png)
+
+#####2.10 Slide med graf
+2016-05-20 - En slide med en test graf syns
