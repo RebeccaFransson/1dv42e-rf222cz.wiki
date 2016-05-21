@@ -14,6 +14,11 @@ Applikationen testades utav Oscar Nordquist. Oscar har höga kunskaper om att an
 Jag frågade Oscar om han hade några synpunkter på min About-sida som skickas ner halvvägs från webbläsarfönstrets topp.
 Oscar tyckte om knappen med pilen men tyckte istället att jag skulle låta about-sidan skickas ner hela vägen över hela webbläsarfönstret och göra det som är bakom suddigt. Detta ska implementeras denna veckan vid tid över.
 
+#####1.2 Slides eller scroll - 2016-05-21
+Applikationen testades utav Sara Petterson. Sara har en examen i marknads-ekonomi och har goda kunskaper om att använda sig utav datorer.
+
+Jag frågade Sara om hon tyckte det var snyggt med slies för att presentera de olika graferna/informationen. Eller om det var snyggare att graferna/informationen presenterades för användaren när man scrollade ner i webbläsaren. Sara tyckte att scroll-effekterna gav applikationen en mer "instagram-känsla" och jag håller med henne. Detta löser troligtvis också mina problem med att graferna inte visas i enskilda slides.
+
 #####1.2
 
 
