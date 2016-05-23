@@ -42,6 +42,7 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|-|Hög|-|
 |4.2|Felmeddelande när applikationen är offline|ej påbörjat|-|Medel|-|
 |4.3|Visa användarens relationer|ej påbörjat|-|Låg|-|
+|4.4|Knapp för att komplettera scrollen|Påbörjat|-|Medel|-|
 
 ### 5. Icke funktionella krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
