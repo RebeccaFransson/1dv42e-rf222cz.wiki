@@ -19,8 +19,8 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |2.2|Räkna ut tillökningen utav användarens bilder|Klart|-|Hög|-|
 |2.3|Räkna ut tillökningen utav användarens följare|Klart|-|Hög|-|
 |2.3|Räkna ut tillökningen utav användarens alla likes|Ej påbörjat|-|Hög|-|
-|2.4|Räkna ut användarens antal likes för de senaste 12 mån|Ej påbörjat|-|Medel|-|
-|2.4|Räkna ut användarens mest populära taggar|Ej påbörjat|-|Hög|-|
+|2.4|Räkna ut användarens antal likes för de senaste 20 bilderna|Ej påbörjat|-|Medel|-|
+|2.5|Räkna ut användarens mest populära taggar|Ej påbörjat|-|Hög|-|
 
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Prio.|Beroenden|Användartest|
@@ -28,8 +28,8 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |3.1|Inloggning/utloggning|Klart|Hög|1.1||
 |3.2|Statistiksida|Påbörjat|Hög|1.2||
 |3.3|Grafer över samlad data|Påbörjat|Hög|1.2||
-|3.4|Animerat flöde vid byte utav visad data|Ej påbörjat|Hög|1.2, 3.3||
-|3.5|Grafer i olika färger|Ej påbörjat|Hög|1.2, 3.3||
+|3.4|Animerat flöde vid byte utav visad data|Klart|Hög|1.2, 3.3||
+|3.5|Grafer i olika färger|Påbörjat|Hög|1.2, 3.3||
 |3.6|Laddnings scen|Påbörjat|Hög|||
 |3.7|Felmeddelanden|Ej påbörjat|Hög|||
 |3.8|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
