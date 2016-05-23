@@ -10,9 +10,10 @@
 |Implementation|Profil-ruta|Klart|Oplanerat|2 h|[3.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Ta bort onödigt access_token|Ej påbörjat|1 h| h||
 |Implementation|Kommentera kod|Ej påbörjat|1 h| h||
+|Implementation|Dynamiskt räkna ut hur många lsides|Ej påbörjat|3 h| h||
 |Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20h**|**15h**||
+|**Sammanlagt**|||**23h**|**15h**||
 
 #####Avvikelser
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
