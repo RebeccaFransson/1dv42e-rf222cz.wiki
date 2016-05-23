@@ -7,11 +7,12 @@
 |Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|1 h||
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h||[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Grafer för att presentera media, followed_by och follows|Klart|5 h|6h|[3.2, 3.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Implementation|Profil-ruta|Klart|Oplanerat|1 h|[3.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Ta bort onödigt access_token|Ej påbörjat|1 h| h||
 |Implementation|Kommentera kod|Ej påbörjat|1 h| h||
 |Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**20h**|**13h**||
+|**Sammanlagt**|||**20h**|**14h**||
 
 #####Avvikelser
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
