@@ -13,6 +13,7 @@
 |Implementation|Dynamiskt räkna ut hur många lsides|Ej påbörjat|3 h| h||
 |Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
+|Dokumentation|Tester|Ej påbörjat|1 h| h||
 |**Sammanlagt**|||**23h**|**15h**||
 
 #####Kvar att göra - uppdaterades 23/5:
