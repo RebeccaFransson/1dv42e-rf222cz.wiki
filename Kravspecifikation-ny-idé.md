@@ -15,7 +15,7 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|2.1|Räkna ut användarens populäraste bild|Påbörjat|-|Hög|-|
+|2.1|Räkna ut användarens populäraste bild|Klart|-|Hög|-|
 |2.2|Räkna ut tillökningen utav användarens bilder|Klart|-|Hög|-|
 |2.3|Räkna ut tillökningen utav användarens följare|Klart|-|Hög|-|
 |2.3|Räkna ut tillökningen utav användarens alla likes|Ej påbörjat|-|Hög|-|
@@ -35,8 +35,6 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |3.8|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 |3.9|Ruta, t vänster, med profil-information|Klart|Hög|||
 
-
-
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
@@ -44,8 +42,5 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |4.2|Felmeddelande när applikationen är offline|ej påbörjat|-|Medel|-|
 |4.3|Visa användarens relationer|ej påbörjat|-|Låg|-|
 |4.4|Knapp för att komplettera scrollen|Påbörjat|-|Medel|-|
-
-### 5. Icke funktionella krav
-|ID|Krav|Status|Tester|Prio.|Beroenden|
-|----|-------|----------|----------|----|----------:|
-|5.1|Spara data på serven så inga onödiga API anrop behövs göras|ej påbörjat|-|Medel|-|
+|4.5|Spara data på serven så inga onödiga API anrop behövs göras|Klart|-|Hög|-|
+|4.6|Navigation mellan informationen|Ej påbörjat|-|Medel|-|
