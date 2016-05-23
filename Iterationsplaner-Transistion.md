@@ -18,4 +18,5 @@
 #####Avvikelser
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
 
-Profil-rutan skall stanna när man börjar skrolla
+Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få ner den där den var från början när jag scrollat upp igen.
+
