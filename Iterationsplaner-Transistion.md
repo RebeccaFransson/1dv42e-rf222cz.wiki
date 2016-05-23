@@ -24,6 +24,8 @@
 * Laddningsscener
 * Profilen släpper vid scoll up
 * Navigation mellan informationen
+* Favicon
+* Tryck på pil-ned tar en till nästa data
 
 Extra om så hinner:
 * Server 
