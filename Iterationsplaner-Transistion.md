@@ -15,8 +15,22 @@
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
 |**Sammanlagt**|||**23h**|**15h**||
 
+#####Kvar att göra - uppdaterades 23/5:
+* Applikationen ger feedback vid server- och api-fel
+* Uppdatera dokument: arkitektur och installationsaanvisningar
+* Live versionen fungerar
+* Olika färger på graferna
+* Laddningsscener
+* Profilen släpper vid scoll up
+* Navigation mellan informationen
+
+Extra om så hinner:
+* Server 
+* Responsiv
+
 #####Avvikelser
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
 
 Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få ner den där den var från början när jag scrollat upp igen.
+
 
