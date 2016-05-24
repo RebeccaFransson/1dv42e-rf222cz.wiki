@@ -1,7 +1,7 @@
 #Iteration 5 v. 20 **Transistion**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Publikation|Publicera applikationen live|Påbörjat|4 h|1 h||
+|Publikation|Publicera applikationen live|Klart|4 h|6 h||
 |Design|Skapa slideshow|Ej påbörjat|5 h|Avbrutet||
 |Implementation|Skapa scroll|Påbörjat|Oplanerat|6 h||
 |Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|1 h||
@@ -14,12 +14,12 @@
 |Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
 |Dokumentation|Tester|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**23h**|**18h**||
+|**Sammanlagt**|||**23h**|**23h**||
 
 #####Kvar att göra - uppdaterades 23/5:
 * Applikationen ger feedback vid server- och api-fel
 * Uppdatera dokument: arkitektur och installationsaanvisningar
-* Live versionen fungerar
+* Live versionen fungerar - check
 * Olika färger på graferna
 * Laddningsscener
 * Profilen släpper vid scoll up
@@ -36,6 +36,6 @@ efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig fö
 
 Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få ner den där den var från början när jag scrollat upp igen.
 
-Det uppstod några lösenords-inblandade problem när jag försökte ansluta till min digitaloscean-droplet med SSH.
+Det uppstod några lösenords-inblandade problem när jag försökte ansluta till min digitaloscean-droplet med SSH. När jag sedan kom in i min maskin med ssh hade jag stora problem med att starta en mongoDB och skapa en connection till den. Det visade sig att jag tyvärr inte kunde starta en mongoDb på någon annan port än deras default 27017. Och eftersom jag trodde att min port till mitt ip-nummer skulle vara den samma så gav det bara felmeddelandet ´connection refused´. Och när jag googlade på det felmeddelandet var nästan alla svar det samma - jag hade för lite minne kvar. Vilket var jättekonstigt då jag bara använt 10%. När jag sedan provade runt själv testade jag att ändå min port till 8080 och mongos port var fortfarande 27017 och då fungerade det.
 
 
