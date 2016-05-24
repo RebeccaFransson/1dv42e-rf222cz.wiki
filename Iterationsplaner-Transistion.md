@@ -1,7 +1,7 @@
 #Iteration 5 v. 20 **Transistion**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Publikation|Publicera applikationen live|Ej påbörjat|4 h| h||
+|Publikation|Publicera applikationen live|Påbörjat|4 h|1 h||
 |Design|Skapa slideshow|Ej påbörjat|5 h|Avbrutet||
 |Implementation|Skapa scroll|Påbörjat|Oplanerat|6 h||
 |Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|1 h||
@@ -14,7 +14,7 @@
 |Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
 |Dokumentation|Tester|Ej påbörjat|1 h| h||
-|**Sammanlagt**|||**23h**|**17h**||
+|**Sammanlagt**|||**23h**|**18h**||
 
 #####Kvar att göra - uppdaterades 23/5:
 * Applikationen ger feedback vid server- och api-fel
@@ -35,5 +35,7 @@ Extra om så hinner:
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
 
 Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få ner den där den var från början när jag scrollat upp igen.
+
+Det uppstod några lösenords-inblandade problem när jag försökte ansluta till min digitaloscean-droplet med SSH.
 
 
