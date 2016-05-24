@@ -56,15 +56,22 @@ Jag frågade Sara om hon tyckte det var snyggt med slies för att presentera de 
 #####2.8 Spara användarens token
 När användaren loggar in sparas dess id_token för Auth0 i React State.
 ![save_tokens](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_tokens.png)
+2016-05-23 - Tog bort access_token som inte användes och sparar bara id_token i React Sate.
 
 #####2.9 Hämta och skriv ut top tolv bilder
 2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skickas till klienten där bilderna först sparas i React State och skrivs sedan ut.
 ![save_stats](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_statistics.png)
+2016-05-23 - Bytte till top tre istället.
 
 #####2.9 Byt slide med knappar
 2016-05-19 - Genom att klicka på nästa/föregående-knapparna ändras React State och en "slide" blir osynlig och en annan bli aktiv.
 ![toggle_prev_next](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/toggle_prev_next.png)
+2016-05-22 - När byte från slides till scroll slutade byte utav data med knapp att fungera. 
 
 #####2.10 Slide med graf
 2016-05-20 - En slide med en test graf syns
 ![graf](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/graf.png)
+2016-05-22 - Graferna är nu stylde och fungerar fortfarande att rendera ut.
+
+#####2.11 Profil-ruta
+2016-05-23 - Finns nu i vänsta hörnet och följer med användaren när den scrollar ned.
