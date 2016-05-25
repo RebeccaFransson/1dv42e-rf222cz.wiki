@@ -14,7 +14,7 @@
 1. [Iterationsplaner Inception](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Inception)
 1. [Iterationsplaner Elaboration](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Elaboration)
 1. [Iterationsplaner Construction](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Construction)
-1. [Iterationsplaner Transistion](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Transistion)
+1. [Iterationsplaner Transistion + Avslut](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Iterationsplaner-Transistion)
 
 
 ##Skisser
