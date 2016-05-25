@@ -51,4 +51,4 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Design|Titlar till data|Klart|1 h|1 h||
 |Test|skapa test användare till examinationen|Klart|1 h|1 h||
 |Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
-|**Sammanlagt**|||**21h**|**5h**||
+|**Sammanlagt**|||**21h**|**9h**||
