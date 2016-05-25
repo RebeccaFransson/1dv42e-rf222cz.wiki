@@ -15,32 +15,32 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|2.1|Räkna ut användarens populäraste bild|Klart|-|Hög|-|
-|2.2|Räkna ut tillökningen utav användarens bilder|Klart|-|Hög|-|
-|2.3|Räkna ut tillökningen utav användarens följare|Klart|-|Hög|-|
-|2.3|Räkna ut tillökningen utav användarens alla likes|Ej påbörjat|-|Hög|-|
+|2.1|Räkna ut användarens populäraste bilder|Klart|[2.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|2.2|Räkna ut tillökningen utav användarens bilder|Klart|[2.12](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|2.3|Räkna ut tillökningen utav användarens följare|Klart|[2.12](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|2.3|Räkna ut tillökningen utav den användaren följer|Klart|[2.12](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |2.4|Räkna ut användarens antal likes för de senaste 20 bilderna|Ej påbörjat|-|Medel|-|
-|2.5|Räkna ut användarens mest populära taggar|Ej påbörjat|-|Hög|-|
+|2.5|Räkna ut användarens mest populära taggar för de senaste 20 bilderna|Ej påbörjat|-|Medel|-|
 
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Prio.|Beroenden|Användartest|
 |----|-------|---------|----------|----|------:|
-|3.1|Inloggning/utloggning|Klart|Hög|1.1||
-|3.2|Statistiksida|Påbörjat|Hög|1.2||
-|3.3|Grafer över samlad data|Påbörjat|Hög|1.2||
+|3.1|Inloggning/utloggning|Klart|Hög|1.1|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.2|Statistiksida|Påbörjat|Hög|1.2|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.3|Grafer över samlad data|Påbörjat|Hög|1.2|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 |3.4|Animerat flöde vid byte utav visad data|Klart|Hög|1.2, 3.3|[1.2, 2.9, 2.10](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
-|3.5|Grafer i olika färger|Påbörjat|Hög|1.2, 3.3||
-|3.6|Laddnings scen|Påbörjat|Hög|||
-|3.7|Felmeddelanden|Ej påbörjat|Hög|||
+|3.5|Grafer i olika färger|Påbörjat|Hög|1.2, 3.3|[1.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.6|Laddnings scen|Påbörjat|Hög||[1.4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|3.7|Felmeddelanden|Ej påbörjat|Hög||[1.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 |3.8|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 |3.9|Ruta, t vänster, med profil-information|Klart|Hög||[2.11](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|-|Hög|-|
-|4.2|Felmeddelande när applikationen är offline|ej påbörjat|-|Medel|-|
+|4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|[2.13](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|1.2, 1.4, 1.5|
+|4.2|Felmeddelande när applikationen är offline|ej påbörjat|[2.14](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Medel|-|
 |4.3|Visa användarens relationer|ej påbörjat|-|Låg|-|
-|4.4|Knapp för att komplettera scrollen|Påbörjat|-|Medel|-|
-|4.5|Spara data på serven så inga onödiga API anrop behövs göras|Klart|-|Hög|-|
+|4.4|Knapp för att komplettera scrollen|Påbörjat|-|Medel|3.4|
+|4.5|Spara data på serven så inga onödiga API anrop behövs göras|Klart|[2.15](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|1.2, 1.4, 1.5|
 |4.6|Navigation mellan informationen|Ej påbörjat|-|Medel|-|
