@@ -43,7 +43,7 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Dokumentation|Tester|Påbörjat|1 h|1 h||
 |Implementation|Kommentera kod|Ej påbörjat|1 h| h||
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h| h|[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
-|Implementation|En gång i veckan uppdatera statistiken|Ej påbörjat|5 h| h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Implementation|En gång i veckan uppdatera statistiken|Klart|5 h|4 h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Design|Förbättra laddningsscener|Klart|1 h|1 h|[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Design|Favicon|Ej påbörjat|1 h| h||
