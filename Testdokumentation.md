@@ -19,8 +19,15 @@ Applikationen testades utav Sara Petterson. Sara har en examen i marknads-ekonom
 
 Jag frågade Sara om hon tyckte det var snyggt med slies för att presentera de olika graferna/informationen. Eller om det var snyggare att graferna/informationen presenterades för användaren när man scrollade ner i webbläsaren. Sara tyckte att scroll-effekterna gav applikationen en mer "instagram-känsla" och jag håller med henne. Detta löser troligtvis också mina problem med att graferna inte visas i enskilda slides.
 
-#####1.2
+#####1.3 Over-all - 2016-05-15
+ut och inloggning
+statistiksida
+grafer -färger
+profil-ruta
 
+#####1.4 Laddnings scener
+
+#####1.5 Felmeddelanden
 
 ##2 Manuellatester
 #####2.1 Inloggning
@@ -71,7 +78,19 @@ När användaren loggar in sparas dess id_token för Auth0 i React State.
 #####2.10 Slide med graf
 2016-05-20 - En slide med en test graf syns
 ![graf](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/graf.png)
-2016-05-22 - Graferna är nu stylde och fungerar fortfarande att rendera ut.
+2016-05-22 - Graferna är nu stylade och fungerar fortfarande att rendera ut.
 
 #####2.11 Profil-ruta
 2016-05-23 - Finns nu i vänsta hörnet och följer med användaren när den scrollar ned.
+
+#####2.12 Räkna ut tillökningen utav användarens följare, bilder, följd av.
+2016-05-25 - 
+
+#####2.13 Servern uppdaterar statistik en gång i veckan
+2016-05-25 - 
+
+#####2.14 Felmeddelande i offline-läge
+2016-05-25 - 
+
+#####2.15 Spara data på servern
+2016-05-25 - 
