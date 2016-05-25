@@ -43,6 +43,7 @@ Det uppstod några lösenords-inblandade problem när jag försökte ansluta til
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h||[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Design|Förbättra laddningsscener|Ej påbörjat|1 h||[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Design|Favicon|Ej påbörjat|1 h|||
+|Design|Titlar till data|Ej påbörjat|1 h|||
 |Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
 |**Sammanlagt**|||**13h**|**h**||
