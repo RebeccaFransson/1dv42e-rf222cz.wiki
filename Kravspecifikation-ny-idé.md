@@ -38,7 +38,7 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|4.1|Servern uppdaterar sparad statistik en gång i veckan|ej påbörjat|[2.13](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|1.2, 1.4, 1.5|
+|4.1|Servern uppdaterar sparad statistik en gång per dag om det behövs|Klart|[2.13](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|1.2, 1.4, 1.5|
 |4.2|Felmeddelande när applikationen är offline|ej påbörjat|[2.14](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Medel|-|
 |4.3|Visa användarens relationer|ej påbörjat|-|Låg|-|
 |4.4|Knapp för att komplettera scrollen|Påbörjat|-|Medel|3.4|
