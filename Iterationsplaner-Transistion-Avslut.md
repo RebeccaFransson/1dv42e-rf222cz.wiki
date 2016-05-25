@@ -4,13 +4,13 @@
 |Publikation|Publicera applikationen live|Klart|4 h|6 h||
 |Design|Skapa slideshow|Ej påbörjat|5 h|Avbrutet||
 |Implementation|Skapa scroll|Påbörjat|Oplanerat|6 h||
-|Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|1 h||
+|Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|3 h||
 |Implementation|Grafer för att presentera media, followed_by och follows|Klart|5 h|6h|[3.2, 3.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Profil-ruta|Klart|Oplanerat|2 h|[3.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Ta bort onödigt access_token|Klart|1 h|1 h||
-|Implementation|Dynamiskt räkna ut hur många slides|Påbörjat|3 h|1 h||
-|Implementation|En gång i veckan uppdatera statistiken|Påbörjat|5 h| h||
-|**Sammanlagt**|||**23h**|**23h**||
+|Implementation|Dynamiskt räkna ut hur många slides|Klart|3 h|1.5 h||
+|Implementation|En gång i veckan uppdatera statistiken|Påbörjat|5 h| Flyttas till nästa vecka||
+|**Sammanlagt**|||**23h**|**25.5h**||
 
 #####Kvar att göra - uppdaterades 23/5:
 * Applikationen ger feedback vid server- och api-fel
@@ -33,6 +33,8 @@ Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få 
 
 Det uppstod några lösenords-inblandade problem när jag försökte ansluta till min digitaloscean-droplet med SSH. När jag sedan kom in i min maskin med ssh hade jag stora problem med att starta en mongoDB och skapa en connection till den. Det visade sig att jag tyvärr inte kunde starta en mongoDb på någon annan port än deras default 27017. Och eftersom jag trodde att min port till mitt ip-nummer skulle vara den samma så gav det bara felmeddelandet ´connection refused´. Och när jag googlade på det felmeddelandet var nästan alla svar det samma - jag hade för lite minne kvar. Vilket var jättekonstigt då jag bara använt 10%. När jag sedan provade runt själv testade jag att ändå min port till 8080 och mongos port var fortfarande 27017 och då fungerade det.
 
+Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scrollen och det ledde till en dubbel scroll. Valde istället att ha den som en "knapp" som visar att man ska scrolla ner och när användaren är längst ner ändras knappen till en pil uppåt som man kan klicka på. Kanske får tid över att fixa detta och/eller förtydliga med popuprutor.
+
 #Iteration 6 v. 21 **Avslut**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
@@ -41,9 +43,10 @@ Det uppstod några lösenords-inblandade problem när jag försökte ansluta til
 |Dokumentation|Tester|Ej påbörjat|1 h| h||
 |Implementation|Kommentera kod|Ej påbörjat|1 h| h||
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h||[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Implementation|En gång i veckan uppdatera statistiken|Ej påbörjat|5 h| h||
+|Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Design|Förbättra laddningsscener|Ej påbörjat|1 h||[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Design|Favicon|Ej påbörjat|1 h|||
 |Design|Titlar till data|Ej påbörjat|1 h|||
-|Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
 |**Sammanlagt**|||**13h**|**h**||
