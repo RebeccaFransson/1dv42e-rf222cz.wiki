@@ -3,7 +3,7 @@ Baskraven är de viktigaste kraven, och måste vara klara innan applikationen ka
 
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
-|1.1|Inloggning-/utloggningsystem|Klart|[2.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
+|1.1|Inloggning-/utloggningsystem|Klart|[2.1, 2.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Påbörjat|-|Hög|-|
 |1.3|Visa topp tre utav användarens populäraste bilder sedan 20 bilder|Klart|[2.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.4|Spara/uppdatera data om användaren i mongoDB|Klart|[2.4, 2.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
@@ -28,12 +28,12 @@ De statiska kraven har olika hög prioritet. Jag vill att applikationen ska ha m
 |3.1|Inloggning/utloggning|Klart|Hög|1.1||
 |3.2|Statistiksida|Påbörjat|Hög|1.2||
 |3.3|Grafer över samlad data|Påbörjat|Hög|1.2||
-|3.4|Animerat flöde vid byte utav visad data|Klart|Hög|1.2, 3.3||
+|3.4|Animerat flöde vid byte utav visad data|Klart|Hög|1.2, 3.3|[1.2, 2.9, 2.10](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 |3.5|Grafer i olika färger|Påbörjat|Hög|1.2, 3.3||
 |3.6|Laddnings scen|Påbörjat|Hög|||
 |3.7|Felmeddelanden|Ej påbörjat|Hög|||
 |3.8|About-sida, med animation|Påbörjat|Hög||[1.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
-|3.9|Ruta, t vänster, med profil-information|Klart|Hög|||
+|3.9|Ruta, t vänster, med profil-information|Klart|Hög||[2.11](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
 
 ### 4. Funktionella extra-krav
 |ID|Krav|Status|Tester|Prio.|Beroenden|
