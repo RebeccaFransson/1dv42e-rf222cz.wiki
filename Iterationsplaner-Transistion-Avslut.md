@@ -5,31 +5,26 @@
 |Design|Skapa slideshow|Ej påbörjat|5 h|Avbrutet||
 |Implementation|Skapa scroll|Påbörjat|Oplanerat|6 h||
 |Implementation|Knapp för att skolla ned|Påbörjat|Oplanerat|1 h||
-|Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h||[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Grafer för att presentera media, followed_by och follows|Klart|5 h|6h|[3.2, 3.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Profil-ruta|Klart|Oplanerat|2 h|[3.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Ta bort onödigt access_token|Klart|1 h|1 h||
-|Implementation|Kommentera kod|Ej påbörjat|1 h| h||
 |Implementation|Dynamiskt räkna ut hur många slides|Påbörjat|3 h|1 h||
-|Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
-|Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
-|Dokumentation|Tester|Ej påbörjat|1 h| h||
+|Implementation|En gång i veckan uppdatera statistiken|Påbörjat|5 h| h||
 |**Sammanlagt**|||**23h**|**23h**||
 
 #####Kvar att göra - uppdaterades 23/5:
 * Applikationen ger feedback vid server- och api-fel
 * Uppdatera dokument: arkitektur och installationsaanvisningar
 * Live versionen fungerar - check
-* Olika färger på graferna
+* Olika färger på graferna - check
 * Laddningsscener
 * Profilen släpper vid scoll up
-* Navigation mellan informationen
 * Favicon
-* Tryck på pil-ned tar en till nästa data
+* Tryck på pil-ned tar en till nästa data 
 
 Extra om så hinner:
-* Server 
 * Responsiv
+* Navigation mellan informationen
 
 #####Avvikelser
 efter mitt användartest 1.2 med Sara om Slides vs. Scroll bestämde jag mig för att byta ut slidesen mot en scroll istället. På detta sättet kanske jag kommer undan mitt problem med att graferna inte syns i de aktiva slidesn.
@@ -38,4 +33,16 @@ Profil-rutan skall stanna när man börjar skrolla, men jag har problem att få 
 
 Det uppstod några lösenords-inblandade problem när jag försökte ansluta till min digitaloscean-droplet med SSH. När jag sedan kom in i min maskin med ssh hade jag stora problem med att starta en mongoDB och skapa en connection till den. Det visade sig att jag tyvärr inte kunde starta en mongoDb på någon annan port än deras default 27017. Och eftersom jag trodde att min port till mitt ip-nummer skulle vara den samma så gav det bara felmeddelandet ´connection refused´. Och när jag googlade på det felmeddelandet var nästan alla svar det samma - jag hade för lite minne kvar. Vilket var jättekonstigt då jag bara använt 10%. När jag sedan provade runt själv testade jag att ändå min port till 8080 och mongos port var fortfarande 27017 och då fungerade det.
 
-
+#Iteration 6 v. 21 **Avslut**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Dokumentation|Installationsanvisningar|Ej påbörjat|2 h| h||
+|Dokumentation|Uppdatera teknisk specifikation|Ej påbörjat|1 h| h||
+|Dokumentation|Tester|Ej påbörjat|1 h| h||
+|Implementation|Kommentera kod|Ej påbörjat|1 h| h||
+|Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h||[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Design|Förbättra laddningsscener|Ej påbörjat|1 h||[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Design|Favicon|Ej påbörjat|1 h|||
+|Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
+|Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
+|**Sammanlagt**|||**13h**|**h**||
