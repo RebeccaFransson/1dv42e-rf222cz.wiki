@@ -43,12 +43,16 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Dokumentation|Tester|Påbörjat|1 h|1 h||
 |Implementation|Kommentera kod|Ej påbörjat|1 h| h||
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h| h|[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
-|Implementation|En gång i veckan uppdatera statistiken|Klart|5 h|4 h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Implementation|En gång om dagen uppdatera statistiken|Klart|5 h|5 h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Design|Förbättra laddningsscener|Klart|1 h|1 h|[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
-|Design|Favicon|Ej påbörjat|1 h| h||
+|Design|Favicon|Ej påbörjat|1 h|0.5 h||
 |Design|Statistiksida|Klart|1 h|1 h||
 |Design|Titlar till data|Klart|1 h|1 h||
-|Test|skapa test användare till examinationen|Klart|1 h|1 h||
+|Test|Skapa test användare till examinationen|Klart|1 h|1 h||
+|Test|Fixa testdata, ta bort onödig data|Ej påbörjat|Oplanerat|0.5 h||
 |Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
-|**Sammanlagt**|||**21h**|**9h**||
+|**Sammanlagt**|||**21h**|**11h**||
+
+#####Avvikelser
+Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa.
