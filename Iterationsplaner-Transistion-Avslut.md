@@ -50,9 +50,9 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Design|Statistiksida|Klart|1 h|1 h||
 |Design|Titlar till data|Klart|1 h|1 h||
 |Test|Skapa test användare till examinationen|Klart|1 h|1 h||
-|Test|Fixa testdata, ta bort onödig data|Ej påbörjat|Oplanerat|0.5 h||
+|Test|Fixa testdata, ta bort onödig data|Ej påbörjat|Oplanerat|1.5 h||
 |Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
-|**Sammanlagt**|||**21h**|**11h**||
+|**Sammanlagt**|||**21h**|**12h**||
 
 #####Avvikelser
-Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa.
+Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag avr tvungen att lite extra tid på detta vilket inte var planerat.
