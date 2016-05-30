@@ -46,7 +46,7 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Implementation|En gång om dagen uppdatera statistiken|Klart|5 h|5 h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Tryck på pil-ned tar en till nästa data|Ej påbörjat|2 h| h||
 |Design|Förbättra laddningsscener|Klart|1 h|1 h|[3.6](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
-|Design|Favicon|Ej påbörjat|1 h|0.5 h||
+|Design|Favicon|Klart|1 h|0.5 h||
 |Design|Statistiksida|Klart|1 h|1 h||
 |Design|Titlar till data|Klart|1 h|1 h||
 |Test|Skapa test användare till examinationen|Klart|1 h|1 h||
@@ -58,4 +58,4 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 #####Avvikelser
 Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag var tvungen att lite extra tid på detta vilket inte var planerat.
 
-Av någon okänd anledning uppdaterade den publika applikationen statistiken var andra minut. Detta gjorde att det blev för mycket data i databasen och statistiken för alla användare förstördes.
+Av någon okänd anledning uppdaterade den publika applikationen statistiken var andra minut. Detta gjorde att det blev för mycket data i databasen och statistiken för alla användare förstördes. Problemet är var att den publika serven inte var uppdaterad och omstartad. Vilket gjorde att den hade lite test kod i sig som gjorde att den uppdaterade lite oftare än tänkt.
