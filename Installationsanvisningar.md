@@ -1,4 +1,4 @@
-#Publik
+#Publikt
 Applikationen finns live på [denna länk](http://188.166.116.158:8080/)
 
 #Lokalt
