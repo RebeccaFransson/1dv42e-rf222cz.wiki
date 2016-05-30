@@ -1,5 +1,9 @@
 #Mjukvaruarkitektur
-Beslutet av teknik och arkitektur grundades på min önskning utveckla mina javascript-kunskaper. Jag valde därför att skriva min applikation i javascript på både servern och klienten. Men för att utveckla mina kunskaper valde jag att lägga till något nytt. Ett bibliotek till javascript som heter ´React.js´. React används för att bygga användargränsnitt och ses som vyn i MVC-arkitekturen. React är skapat utav Jordan Walke som arbetar på Facebook. Till React används ofta en arkitektur som heter ´FLUX´. Utifrån FLUX skapade Dan Abramov en annan arkitektur som heter ´Redux´. Redux skall vara något simplare än FLUX och är särskilt framtaget för att lätt debugga sin kod. Jag valde att använda min utav Redux i min applikation för att få en snyggare struktur på min kod och för att ´timetravelldebugging´ lät jättecoolt!
+Beslutet av teknik och arkitektur grundades på min önskning utveckla mina javascript-kunskaper. Jag valde därför att skriva min applikation i javascript på både servern och klienten. Men för att utveckla mina kunskaper valde jag att lägga till något nytt. Ett bibliotek till javascript som heter ´React.js´. 
+
+React används för att bygga användargränsnitt och ses som vyn i MVC-arkitekturen. React är skapat utav Jordan Walke som arbetar på Facebook. Till React används ofta en arkitektur som heter ´FLUX´. Utifrån FLUX skapade Dan Abramov en annan arkitektur som heter ´Redux´. Redux skall vara något simplare än FLUX och är särskilt framtaget för att lätt debugga sin kod. 
+
+Jag valde att använda min utav Redux i min applikation för att få en snyggare struktur på min kod och för att ´timetravelldebugging´ lät jättecoolt!
 
 ####Arkitektur flöde
 ![react-redux](https://camo.githubusercontent.com/83fef7601c50c8b025953579e5c5be3aa47ee51d/687474703a2f2f692e696d6775722e636f6d2f30756e68744e512e6a7067)
