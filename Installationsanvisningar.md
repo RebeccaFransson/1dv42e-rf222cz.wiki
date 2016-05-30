@@ -7,9 +7,9 @@ Men om du vill prova applikationen på lokalt följder du följande steg:
 1. Ladda ned projektet, [här](https://github.com/RebeccaFransson/1dv42e-rf222cz/archive/master.zip)
 1. Packa upp zipen
 1. Öppna någonsorts terminal i mappen, tex git bash
-1. Kör ´npm install´ - för att ladda ned alla använda npms
-1. Kör ´npm run ww´ - för att köra webpack watch som håller koll på förändringar i javascript koden och uppdaterar din React kod till ren javascript.
-1. Kör ´npm run serve´ - som startar nodemon på servern så att den håller koll på server koden och startar om servern om koden förändras
+1. Kör `npm install` - för att ladda ned alla använda npms
+1. Kör `npm run ww` - för att köra webpack watch som håller koll på förändringar i javascript koden och uppdaterar din React kod till ren javascript.
+1. Kör `npm run serve` - som startar nodemon på servern så att den håller koll på server koden och startar om servern om koden förändras
 1. Öppna sedan applikationen på [localhost:8080](localhost:8080)
 
 Applikationens databas är publik och därför behöver inte du starta någon Mongo databas.
