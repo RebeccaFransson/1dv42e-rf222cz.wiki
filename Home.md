@@ -22,6 +22,10 @@
 * [Andra skisser ny idé - 28/4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-28-4)
 * [Skisser Instagram Statistics - 17/5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-17-5)
 
+##Kända problem
+* Knappen med pil nedåt, som skall ta användaren till nästa data, fungerar inte. Denna är dock inte jätteviktig därför har detta problemet skjutits på.
+* Applikationen är något responsiv men INTE mobilanpassad
+* Applikationen saknar navigation mellan datan. Dock är det så inte mycket data som presenteras därför har detta prioriterats bort.
 
 #Gamla idén
 * [Visionsdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)
