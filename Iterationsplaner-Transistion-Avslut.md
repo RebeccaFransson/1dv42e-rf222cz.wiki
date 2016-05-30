@@ -50,9 +50,12 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Design|Statistiksida|Klart|1 h|1 h||
 |Design|Titlar till data|Klart|1 h|1 h||
 |Test|Skapa test användare till examinationen|Klart|1 h|1 h||
-|Test|Fixa testdata, ta bort onödig data|Ej påbörjat|Oplanerat|1.5 h||
-|Presentation|Skapa, träna på presentation|Ej påbörjat|3 h| h||
+|Test|Fixa testdata, ta bort onödig data|Påbörjat|Oplanerat|1.5 h||
+|Presentation|Skapa presentation|Påbörjat|3 h|4 h||
+|Presentation|Träna på presentationen|Påbörjat|Oplanerat|2 h||
 |**Sammanlagt**|||**21h**|**12h**||
 
 #####Avvikelser
-Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag avr tvungen att lite extra tid på detta vilket inte var planerat.
+Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag var tvungen att lite extra tid på detta vilket inte var planerat.
+
+Av någon okänd anledning uppdaterade den publika applikationen statistiken var andra minut. Detta gjorde att det blev för mycket data i databasen och statistiken för alla användare förstördes.
