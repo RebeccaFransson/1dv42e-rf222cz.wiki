@@ -14,3 +14,7 @@ Men om du vill prova applikationen på lokalt följder du följande steg:
 
 Applikationens databas är publik och därför behöver inte du starta någon Mongo databas.
 Om du vill lära dig mer om hur du startar din egen Mongo databas hittar du installationshänvisningar på deras [hemsida](https://docs.mongodb.com/manual/installation/).
+
+Du har möjlighet att lägga till testdata när du uppdaterar en användare, finns i filen `/server/controllers/usersController.js`
+
+Tyvärr Kan du bara logga in med det tilldelade lnu instagram-kontot. Detta på grund utav att min Instagram-applikation bara är i sand-boxmode och man behöver inte inbjudan för att kunna få vara med i min sand-box.
