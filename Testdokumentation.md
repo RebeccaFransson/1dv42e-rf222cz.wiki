@@ -39,6 +39,7 @@ profil-ruta
 
 #####2.3 Utloggning 
 2016-05-05 - Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
+
 2016-05-17 - Ändrade `window.location.hash` och på så sätt kunde användaren inte ladda om sidan och fortfarande ha kvar sitt token_id.
 ![logout](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/logout.png)
 
@@ -47,7 +48,9 @@ profil-ruta
 
 #####2.5 Hämta sparad data från mongodb. 
 2016-05-10 - Användarens sparade profil och statistik hämtades från mongoDB med hjälp utav paketet mongoose.
+
 2016-05-19 - Efter omstrukturering utav koden på serversidan fungerade ej test 2.5 längre. 
+
 2016-05-20 - Efter att ha bytt ut några variabler som döptes om fungerar nu test 2.5 igen.
 
 #####2.6 Promises 
@@ -57,27 +60,33 @@ profil-ruta
 
 #####2.7 Uppdatera sparad användare 
 2016-05-17 - Användarens uppdaterade profil sparas till databasen mongoDB med hjälp utav paketet mongoose.
+
 2016-05-19 - Efter omstrukturering utav koden på serversidan fungerade ej test 2.7 längre.
+
 2016-05-20 - Efter att ha bytt ut några variabler som döptes om fungerar nu test 2.7 igen. 
 
 #####2.8 Spara användarens token
-När användaren loggar in sparas dess id_token för Auth0 i React State.
+2016-05-10 - När användaren loggar in sparas dess id_token för Auth0 i React State.
 ![save_tokens](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_tokens.png)
+
 2016-05-23 - Tog bort access_token som inte användes och sparar bara id_token i React Sate.
 
 #####2.9 Hämta och skriv ut top tolv bilder
 2016-05-17 - Serven frågar API om användarens bilder och räknar sedan ut vilka utav dem som är de tolv populäraste bilderna. Listan med de populäraste bidlerna skickas till klienten där bilderna först sparas i React State och skrivs sedan ut.
 ![save_stats](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_statistics.png)
+
 2016-05-23 - Bytte till top tre istället.
 
 #####2.9 Byt slide med knappar
 2016-05-19 - Genom att klicka på nästa/föregående-knapparna ändras React State och en "slide" blir osynlig och en annan bli aktiv.
 ![toggle_prev_next](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/toggle_prev_next.png)
+
 2016-05-22 - När byte från slides till scroll slutade byte utav data med knapp att fungera. 
 
 #####2.10 Slide med graf
 2016-05-20 - En slide med en test graf syns
 ![graf](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/graf.png)
+
 2016-05-22 - Graferna är nu stylade och fungerar fortfarande att rendera ut.
 
 #####2.11 Profil-ruta
