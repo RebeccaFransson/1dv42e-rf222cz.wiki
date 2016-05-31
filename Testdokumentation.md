@@ -7,6 +7,8 @@ En gång i veckan testas också alla dokumenterade manuella tester igen för att
 
 I kravspecifikationen kan man se om kravet har blivit testat och vilket krav som tillhör vilken test.
 
+Jag hoppades på att kunna införa lite automatiserade tester också, men tyvärr blev det bort prioriterat då jag valde att fokusera på att få en bra applikation i första hand. Jag hade några problem i början av projektet när jag bytte idé som gjorde att jag inte satte igång med några automatiska tester i början av idén eftersom jag hellre ville sätta igång med applikationen.
+
 ##1 Användartester 
 #####1.1 About-sida - 2016-04-27
 Applikationen testades utav Oscar Nordquist. Oscar har höga kunskaper om att använda sig utav datorer. Oscar studerar till webbprogrammerare på linneuniversitetet. Han är också intresserad utav design.
