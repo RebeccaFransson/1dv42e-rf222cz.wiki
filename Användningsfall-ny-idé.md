@@ -9,7 +9,7 @@
 1. Applikationen visar sedan upp statistik för användaren om dess Instagram konto, ett popup-fönster kommer också förklara för användaren att den gärna får återkomma senare då vi hunnit samla ännu mer information om användarens Instagram.
 
 
-##2. En Redan registerad användare loggar in
+##2. En redan registerad användare loggar in
 1. En icke registrerad användare öppnar applikationen
 1. Applikationen visar start sidan för användaren och användaren får ett val att logga in med sin instagram
 1. Användaren väljer att logga in
@@ -22,3 +22,6 @@
 ##3. Användaren loggar ut
 1. Användaren klickar på logga ut knappen
 1. Applikationen tar användaren tillbaka till startsidan och visar inloggnings-knappen
+
+##4. En användare som varit inaktiv en längre tid loggar in
+1.
