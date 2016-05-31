@@ -104,10 +104,7 @@ Laddningscenerna tyckte han var simpla, han hade velat ha någon animation men h
 
 2016-05-31 - Problemet med att servern uppdaterade flera gånger om dagen kom från npmet. Istället bytte jag npm och nu fingerar det fint
 
-#####2.14 Felmeddelande i offline-läge
-2016-05-25 - 
-
-#####2.15 Spara data på servern
+#####2.14 Spara data på servern
 2016-05-25 - Data sparas på servern med hjälp utav ett npm som fungerar som local-storage
 
 #####2.15 Knappen för nästa slide
