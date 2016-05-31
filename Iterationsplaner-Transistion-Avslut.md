@@ -35,11 +35,11 @@ Det uppstod några lösenords-inblandade problem när jag försökte ansluta til
 
 Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scrollen och det ledde till en dubbel scroll. Valde istället att ha den som en "knapp" som visar att man ska scrolla ner och när användaren är längst ner ändras knappen till en pil uppåt som man kan klicka på. Kanske får tid över att fixa detta och/eller förtydliga med popuprutor.
 
-#Iteration 6 v. 21 **Avslut**
+#Iteration 6 v. 21 och 22 **Avslut**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Dokumentation|Installationsanvisningar|Klart|2 h|0.5 h||
-|Dokumentation|Uppdatera teknisk specifikation|Klart|1 h|1 h||
+|Dokumentation|Uppdatera teknisk specifikation|Klart|1 h|0.5 h||
 |Dokumentation|Tester|Påbörjat|1 h|1 h||
 |Implementation|Kommentera kod|Påbörjat|1 h|1 h||
 |Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h| h|[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
@@ -54,7 +54,7 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Test|Fixa testdata, ta bort onödig data|Klart|Oplanerat|1.5 h||
 |Presentation|Skapa presentation|Påbörjat|3 h|4 h||
 |Presentation|Träna på presentationen|Påbörjat|Oplanerat|3.5 h||
-|**Sammanlagt**|||**21h**|**25h**||
+|**Sammanlagt**|||**21h**|**25.5h**||
 
 #####Avvikelser
 Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag var tvungen att lite extra tid på detta vilket inte var planerat.
