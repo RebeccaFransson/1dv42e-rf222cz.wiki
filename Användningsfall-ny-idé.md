@@ -24,4 +24,5 @@
 1. Applikationen tar användaren tillbaka till startsidan och visar inloggnings-knappen
 
 ##4. En användare som varit inaktiv en längre tid loggar in
-1.
+1. Användaren klickar på login-knappen och autentiserar sig
+1. När användaren loggar in presenteras information om hans statistik. Information som presenteras har applikationen samlat på. Applikationen har uppdaterat användarens statisk en gång i veckan fast än användaren varit inaktiv.
