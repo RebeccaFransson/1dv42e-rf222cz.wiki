@@ -109,3 +109,6 @@ Laddningscenerna tyckte han var simpla, han hade velat ha någon animation men h
 
 #####2.15 Spara data på servern
 2016-05-25 - Data sparas på servern med hjälp utav ett npm som fungerar som local-storage
+
+#####2.15 Knappen för nästa slide
+2016-05-31 - Ett tryck på pil-knappen tar användaren till nästa slide. När användaren är längst ned pekar pilen uppåt och ett tryck då tar användaren längst upp igen.
