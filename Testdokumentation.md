@@ -20,12 +20,14 @@ Applikationen testades utav Sara Petterson. Sara har en examen i marknads-ekonom
 Jag frågade Sara om hon tyckte det var snyggt med slies för att presentera de olika graferna/informationen. Eller om det var snyggare att graferna/informationen presenterades för användaren när man scrollade ner i webbläsaren. Sara tyckte att scroll-effekterna gav applikationen en mer "instagram-känsla" och jag håller med henne. Detta löser troligtvis också mina problem med att graferna inte visas i enskilda slides.
 
 #####1.3 Over-all - 2016-05-15
-ut och inloggning
-statistiksida
-grafer -färger
-profil-ruta
+Användartestet gjordes med Oscar Nordquist igen. Jag frågade honom om följande: in och utloggning, laddningsscener, graferna, profil-rutan och en over-all-look.
+
+Oscar tyckte applikationens helhet var hemmatrevligt. Han hade velat ha en animation på knappen som tar användaren upp och ner när knappen byter håll. 
 
 #####1.4 Laddnings scener
+Användartestet gjordes med Oscar Nordquist igen.
+
+Laddningscenerna tyckte han var simpla, han hade velat ha någon animation men han förstår att det är en laddningsscen och att det inte är första prioritering.
 
 #####1.5 Felmeddelanden
 
@@ -90,16 +92,20 @@ profil-ruta
 2016-05-22 - Graferna är nu stylade och fungerar fortfarande att rendera ut.
 
 #####2.11 Profil-ruta
-2016-05-23 - Finns nu i vänsta hörnet och följer med användaren när den scrollar ned.
+2016-05-23 - Finns nu i vänstra hörnet och följer med användaren när den scrollar ned.
 
 #####2.12 Räkna ut tillökningen utav användarens följare, bilder, följd av.
-2016-05-25 - 
+2016-05-25 - Applikationen uppdaterar användarens statistik och på så sätt samlas data i en array som sedan skrivs ut som en graf.
 
 #####2.13 Servern uppdaterar statistik en gång i veckan
-2016-05-25 - 
+2016-05-25 - Servern uppdaterar nu statistik en gång i veckan(en gång om dagen vid tester)
+
+2016-05-30 - Servern uppdaterade flera gånger per dag och förstörde databasen
+
+2016-05-31 - Problemet med att servern uppdaterade flera gånger om dagen kom från npmet. Istället bytte jag npm och nu fingerar det fint
 
 #####2.14 Felmeddelande i offline-läge
 2016-05-25 - 
 
 #####2.15 Spara data på servern
-2016-05-25 - 
+2016-05-25 - Data sparas på servern med hjälp utav ett npm som fungerar som local-storage
