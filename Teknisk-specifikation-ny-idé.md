@@ -9,7 +9,7 @@
 * Express.js - för routing på serven
 
 ###Arkitektur
-* Redux
+* [Redux](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Mjukvaruarkitektur)
 
 ###Hosting
 * Digital ocean
