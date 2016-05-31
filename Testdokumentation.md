@@ -22,7 +22,7 @@ Jag frågade Sara om hon tyckte det var snyggt med slies för att presentera de 
 #####1.3 Over-all - 2016-05-15
 Användartestet gjordes med Oscar Nordquist igen. Jag frågade honom om följande: in och utloggning, laddningsscener, graferna, profil-rutan och en over-all-look.
 
-Oscar tyckte applikationens helhet var hemmatrevligt. Han hade velat ha en animation på knappen som tar användaren upp och ner när knappen byter håll. 
+Oscar tyckte applikationens helhet var hemmatrevligt. Han hade velat ha en animation på knappen som tar användaren upp och ner när knappen byter håll. Oscar tyckte informations-rutan hade blivit mycket bättre!
 
 #####1.4 Laddnings scener
 Användartestet gjordes med Oscar Nordquist igen.
