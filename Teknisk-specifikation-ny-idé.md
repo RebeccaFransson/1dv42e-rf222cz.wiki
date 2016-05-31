@@ -6,8 +6,10 @@
 
 ###Ramverk
 * React.js - för att bygga användargränssnitt - används som _V_ i **MVC**
-* Express.js - som 
-*
+* Express.js - för routing på serven
+
+###Arkitektur
+* Redux
 
 ###Hosting
 * Digital ocean
@@ -16,7 +18,7 @@
 * Node.js
 
 ###Databas
-* Mongoose
+* Mongo
 
 ###Utvecklingsmiljö
 * Atom
@@ -27,7 +29,7 @@
 
 ###NPM
 * auth0-lock
-* babel-loader
+* babel-loader - För att göra om react-koden till minifierad javascript
 * babel-plugin-add-module-exports
 * babel-plugin-react-html-attrs
 * babel-plugin-transform-class-properties
@@ -38,15 +40,20 @@
 * body-parser
 * bootstrap
 * browserify
+* chart.js - för att skapa canvas med grafer
+* cron - för att uppdatera en gång i veckan
 * express
 * jquery
 * json-loader
 * mongoose
+* node-persist - "localstorage" på servern
 * react
 * react-dom
 * react-redux
-* reactify ?
+* reactify 
 * redux
+* request - för att göra förfrågningar till instagram
+* scrollreveal - för att slida in div-taggar
 * transform-loader
 * underscore
 * vinyl-source-stream
