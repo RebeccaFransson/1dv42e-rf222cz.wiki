@@ -4,7 +4,7 @@ Baskraven är de viktigaste kraven, och måste vara klara innan applikationen ka
 |ID|Krav|Status|Tester|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |1.1|Inloggning-/utloggningsystem|Klart|[2.1, 2.3](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
-|1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Klart|-|Hög|[2.12](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|
+|1.2|Räkna ut statistik om användarens Instagram (Se punkt 2)|Klart|[2.12](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.3|Visa topp tre utav användarens populäraste bilder sedan 20 bilder|Klart|[2.9](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.4|Spara/uppdatera data om användaren i mongoDB|Klart|[2.4, 2.7](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
 |1.5|Hämta data om användaren från mongoDB|Klart|[2.5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)|Hög|-|
