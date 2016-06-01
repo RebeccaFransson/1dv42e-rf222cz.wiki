@@ -41,8 +41,7 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Dokumentation|Installationsanvisningar|Klart|2 h|0.5 h||
 |Dokumentation|Uppdatera teknisk specifikation|Klart|1 h|0.5 h||
 |Dokumentation|Tester|Påbörjat|1 h|1 h||
-|Implementation|Kommentera kod|Påbörjat|1 h|1 h||
-|Implementation|Felmeddelande när applikationen är offline|Ej påbörjat|1 h| h|[4.2](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
+|Implementation|Kommentera kod|Påbörjat|1 h|2 h||
 |Implementation|En gång om dagen uppdatera statistiken|Klart|5 h|5 h|[4.1](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Kravspecifikation-ny-id%C3%A9)|
 |Implementation|Informations ruta|Klart|2 h|2 h||
 |Implementation|Knapp med pil ned tar användaren till nästa data|Klart|Oplanerat|3 h||
@@ -52,11 +51,14 @@ Fick inte knappen att scrolla ner med att fungera. Det triggade bara igång scro
 |Design|Titlar till data|Klart|1 h|1 h||
 |Test|Skapa test användare till examinationen|Klart|1 h|1 h||
 |Test|Fixa testdata, ta bort onödig data|Klart|Oplanerat|1.5 h||
-|Presentation|Skapa presentation|Påbörjat|3 h|4 h||
-|Presentation|Träna på presentationen|Påbörjat|Oplanerat|3.5 h||
-|**Sammanlagt**|||**21h**|**25.5h**||
+|Presentation|Skapa presentation|Klart|3 h|4 h||
+|Presentation|Träna på presentationen|Klart|Oplanerat|3.5 h||
+|Presentation|Presentera presentationen|Klart|1 h|1 h||
+|**Sammanlagt**|||**22h**|**28.5h**||
 
 #####Avvikelser
 Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppdateringen inte sparades och detta tog lite tid att hitta. Men problemet gick snabbt att lösa. När jag sedan hade löst detta hade ny data sparats till databasen och när jag försökte ta bort detta ändrades alla använder till en använde, så jag valde att radera hela databasen och lägga in lite test-data istället! Detta gjorde att jag var tvungen att lite extra tid på detta vilket inte var planerat.
 
 Av någon okänd anledning uppdaterade den publika applikationen statistiken var andra minut. Detta gjorde att det blev för mycket data i databasen och statistiken för alla användare förstördes. Problemet är var att den publika serven inte var uppdaterad och omstartad. Vilket gjorde att den hade lite test kod i sig som gjorde att den uppdaterade lite oftare än tänkt.
+
+På grund utav att jag bytte idé tänkte jag inte så mycket på något testramverk för automatiska tester i början av idén. Men nu i slutet känner jag att jag gärna vill testa på det, men är orolig om tiden räcker till för att studera ett nytt ramverk och skriva test-kod. Kanske ska fokusera på error-meddelanden istället?
