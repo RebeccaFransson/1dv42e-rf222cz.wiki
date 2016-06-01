@@ -12,6 +12,7 @@ Flödet för min applikation ser ut som ovanstående. En användare sätter igå
 
 ####Lägga till funktionalitet
 Om man vill lägga till en funktionalitet i applikationen gör man så som jag beskrivit i ovanstående stycke. Man skapar ett event och berättar vad som skall hända när eventet sätts igång i reducern. I Redux behövs bara en store som tar hand om all data i applikationen.
+Om man vill lägga till en ny slide lägger man bara till react-koden för den i `app/components/StatisticsSlides.js`.
 
 ####Databasmodell
 MongoDB är en noSQL databas och har inga relationer. 
