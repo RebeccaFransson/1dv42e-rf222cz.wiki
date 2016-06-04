@@ -26,12 +26,15 @@ Användartestet gjordes med Oscar Nordquist igen. Jag frågade honom om följand
 
 Oscar tyckte applikationens helhet var hemmatrevligt. Han hade velat ha en animation på knappen som tar användaren upp och ner när knappen byter håll. Oscar tyckte informations-rutan hade blivit mycket bättre!
 
-#####1.4 Laddnings scener
+#####1.4 Laddnings scener - 2016-06-01
 Användartestet gjordes med Oscar Nordquist igen.
 
 Laddningscenerna tyckte han var simpla, han hade velat ha någon animation men han förstår att det är en laddningsscen och att det inte är första prioritering.
 
-#####1.5 Felmeddelanden
+#####1.5 Felmeddelanden - 2016-06-02
+Användartesten gjordes av Oscar Nordquist igen.
+
+Han tyckte fel meddelandena var lagom stora med bra information till användaren. Han tyckte också jag skulle ha en ladda om sidan knapp så användaren vet vad den skall göra där näst. Denna knapp kommer dock att ha låg prioritet.
 
 ##2 Manuellatester
 #####2.1 Inloggning
@@ -106,8 +109,14 @@ Laddningscenerna tyckte han var simpla, han hade velat ha någon animation men h
 
 2016-05-31 - Problemet med att servern uppdaterade flera gånger om dagen kom från npmet. Istället bytte jag npm och nu fingerar det fint
 
+2016-06-04 - Servern uppdaterade inte datan igår den 3/6. Jag tror den gjorde det för att jag hade loggat in själv och uppdaterat den 2/6 väldigt sent på dagen, det gjorde att när den automatiska uppdateringen skulle ske den 3/6 hade det inte gått 24 timmar efter senaste uppdateringen. Jag vet inte om jag ska ändra antalet timmar eller fundera på en ny lösning till att räkna ut en dags skillnad mellan tiderna. Men eftersom funktionaliteten fortfarande uppdaterar en gång om dagen så låter jag det vara och byter uppdatering en gång om dagen till en gång i veckan så som det var tänkt från början.(Uppdatering en gång om dagen var bara nu i produktionen så att det enklare skulle gå att testa.)
+
 #####2.14 Spara data på servern
 2016-05-25 - Data sparas på servern med hjälp utav ett npm som fungerar som local-storage
 
 #####2.15 Knappen för nästa slide
 2016-05-31 - Ett tryck på pil-knappen tar användaren till nästa slide. När användaren är längst ned pekar pilen uppåt och ett tryck då tar användaren längst upp igen.
+
+
+##Sluttester
+**2016-06-04** - Gick igenom testerna _2.1_ till _2.15_ för att kontrollera att applikationen fungerade innan inlämning. Problem med test _2.13_ - läs mer längre upp på _2.13_.
