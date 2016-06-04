@@ -23,9 +23,11 @@
 * [Andra skisser ny idé - 28/4](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-28-4)
 * [Skisser Instagram Statistics - 17/5](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Skisser-17-5)
 
-##Kända problem
+##Att göra i framtiden
 * Applikationen är något responsiv men INTE mobilanpassad
 * Applikationen saknar navigation mellan datan. Dock är det så inte mycket data som presenteras därför har detta prioriterats bort.
+* Att byta intervall, månader, veckor, dagar på graferna.
+* Lägga till mer statistik
 
 #Gamla idén
 * [Visionsdokument](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Vision)
