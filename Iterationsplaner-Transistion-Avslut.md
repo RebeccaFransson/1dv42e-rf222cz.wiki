@@ -62,3 +62,5 @@ Trodde jag var klar med att spara data en gång om dagen men såg sedan att uppd
 Av någon okänd anledning uppdaterade den publika applikationen statistiken var andra minut. Detta gjorde att det blev för mycket data i databasen och statistiken för alla användare förstördes. Problemet är var att den publika serven inte var uppdaterad och omstartad. Vilket gjorde att den hade lite test kod i sig som gjorde att den uppdaterade lite oftare än tänkt.
 
 På grund utav att jag bytte idé tänkte jag inte så mycket på något testramverk för automatiska tester i början av idén. Men nu i slutet känner jag att jag gärna vill testa på det, men är orolig om tiden räcker till för att studera ett nytt ramverk och skriva test-kod. Kanske ska fokusera på error-meddelanden istället?
+
+Tyvärr är det något som går fel när jag ska köra corn på den publika servern. Och ibland kan den hitta npmet och ibland inte. Det gör att den bara uppdaterar en gång om dagen tills den stöter på detta felet då slutar den uppdatera.
