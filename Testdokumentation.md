@@ -1,5 +1,5 @@
 ##Testrutiner
-Mindre manuella tester utföra hela tiden under implementationens gång. När en större funktionalitet utförs ett större manuellt test som också dokumenteras.
+Mindre manuella tester utföra hela tiden under implementationens gång. När en större funktionalitet utförs ett större manuellt test som också dokumenteras. Ny dokumentation om utförda tester görs också när en funktionalitet har förändrats eller ett problem uppstått.
 
 Användartester utförs och dokumenteras cirka en gång i veckan. Detta genom att låta en utomstående person testa applikationen och säga sina synpunkter.
 
@@ -44,7 +44,7 @@ Han tyckte fel meddelandena var lagom stora med bra information till användaren
 ![save_profile](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/save_profile.png)
 
 #####2.2 Användarens profil kommer över till servern
-2016-05-02 - Testade att skicka över användarens profil till serven. Detta fungerade bäst med ett ajax-anrop efter några test med olika lösningar.
+2016-05-02 - Testade att skicka över användarens profil till serven. Detta fungerade bäst med ett ajax-anrop med hjälp utav jQuery. jQuery användes då det redan var installerat.
 
 #####2.3 Utloggning 
 2016-05-05 - Testade att logga ut. När användaren klickar på logga ut knappen så raderas sessionStorage och det som är i state. Dock när man laddar om sidan efter en utloggning så loggas man in igen. Detta troligtvis för att det finns ett access_token i urlen som säger till Auth0 att logga in. Detta skall fixas i helgen - vecka 18.
