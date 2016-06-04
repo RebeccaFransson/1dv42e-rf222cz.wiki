@@ -89,6 +89,7 @@ Han tyckte fel meddelandena var lagom stora med bra information till användaren
 ![toggle_prev_next](https://raw.githubusercontent.com/RebeccaFransson/1dv42e-rf222cz/master/Bilder/toggle_prev_next.png)
 
 2016-05-22 - När byte från slides till scroll slutade byte utav data med knapp att fungera. 
+2016-06-02 - Vid en mindre skärm fungerar inte knappen lika väl, då kan det hända att den inte tar användaren tollräckligt långt ner och användaren måste scrolla sista biten själv. 
 
 #####2.10 Slide med graf
 2016-05-20 - En slide med en test graf syns
