@@ -1,5 +1,6 @@
 #Publikt
 Applikationen finns live på [denna länk](http://188.166.116.158:8080/)
+Logga in på test användaren som ni fick på mail för att få se hela applikationen med exempeldata.
 
 #Lokalt
 Men om du vill prova applikationen på lokalt följder du följande steg:
