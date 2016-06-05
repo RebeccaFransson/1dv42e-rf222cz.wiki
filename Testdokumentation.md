@@ -114,6 +114,9 @@ Han tyckte fel meddelandena var lagom stora med bra information till användaren
 
 2016-06-04 - Servern uppdaterade inte datan igår den 3/6. Jag tror den gjorde det för att jag hade loggat in själv och uppdaterat den 2/6 väldigt sent på dagen, det gjorde att när den automatiska uppdateringen skulle ske den 3/6 hade det inte gått 24 timmar efter senaste uppdateringen. Jag vet inte om jag ska ändra antalet timmar eller fundera på en ny lösning till att räkna ut en dags skillnad mellan tiderna. Men eftersom funktionaliteten fortfarande uppdaterar en gång om dagen så låter jag det vara och byter uppdatering en gång om dagen till en gång i veckan så som det var tänkt från början.(Uppdatering en gång om dagen var bara nu i produktionen så att det enklare skulle gå att testa.)
 
+2016-06-05 - Ändrade från 24h spann vid uppdateringar till att jämföra det sparade datumet till dagens datum och på så sätt kan det gå mindre än 24h mellan uppdateringarna men inte flera gånger per dag. Det finns också ett problem med cron-npmet, något som gör att den publika servern hittar den ibland och ibland inte. Istället för att använda ett npm kan jag istället skapa min egen schemalagda uppdatering, men det blir en fix som kommer göras under sommaren.
+![notfindmodule](https://github.com/RebeccaFransson/1dv42e-rf222cz/blob/master/Bilder/notfindCRON.png)
+
 #####2.14 Spara data på servern
 2016-05-25 - Data sparas på servern med hjälp utav ett npm som fungerar som local-storage
 
