@@ -6,7 +6,7 @@
 * [Tekniskspecifikation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Teknisk-specifikation-ny-id%C3%A9)
 * [Risklista](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Risklista-ny-id%C3%A9)
 * [Mjukvaruarkitektur](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Mjukvaruarkitektur)
-* [Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)
+* **[Installationsanvisningar](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Installationsanvisningar)**
 
 ##Testning
 * [Testrutiner & testdokumentation](https://github.com/RebeccaFransson/1dv42e-rf222cz/wiki/Testdokumentation)
